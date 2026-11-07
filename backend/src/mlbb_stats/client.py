@@ -1,3 +1,5 @@
+import time
+
 import httpx
 
 from .config import BASE_URL, TIMEOUT
@@ -28,3 +30,20 @@ class ArenaClient:
 
     def __exit__(self, *exc) -> None:
         self.close()
+
+    def paginate(
+        self, path: str, page_size: int = 100, max_pages: int = 50,
+        delay: float = 0.3, **params,
+    ) -> list[dict]:
+        pages: list[dict] = []
+        seen = 0
+        for index in range(1, max_pages + 1):
+            body = self.get(path, size=page_size, index=index, **params)
+            pages.append(body)
+            records = body["data"].get("records") or []
+            seen += len(records)
+            total = body["data"].get("total")
+            if not records or (total is not None and seen >= total):
+                break
+            time.sleep(delay)
+        return pages

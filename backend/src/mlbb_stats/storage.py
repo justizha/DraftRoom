@@ -1,30 +1,47 @@
+import gzip
 import json
-from dataclasses import asdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import FRONTEND_DATA_DIR, RAW_DIR
-from .models import HeroRank
 
 
-def _now() -> datetime:
+def utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
 
 def save_raw(name: str, body: dict) -> Path:
-    """Keep the untouched API response, so a parser change never loses data."""
+    """Untouched API responses, gzipped. A parser change never loses data."""
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    path = RAW_DIR / f"{name}_{_now():%Y%m%dT%H%M%SZ}.json"
-    path.write_text(json.dumps(body, ensure_ascii=False), encoding="utf-8")
+    path = RAW_DIR / f"{name}_{utc_now():%Y%m%dT%H%M%SZ}.json.gz"
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump(body, f, ensure_ascii=False)
     return path
 
 
-def write_rank_json(heroes: list[HeroRank]) -> Path:
-    FRONTEND_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    path = FRONTEND_DATA_DIR / "hero_rank.json"
-    payload = {
-        "fetched_at": _now().isoformat(),
-        "heroes": [asdict(h) for h in heroes],
-    }
-    path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+def write_dataset(dataset: str, label: str, payload: dict) -> Path:
+    folder = FRONTEND_DATA_DIR / dataset
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / f"{label}.json"
+    path.write_text(
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+    )
+    return path
+
+
+def rebuild_manifest() -> Path:
+    """Index of everything exported, so the frontend can build its filters dynamically."""
+    manifest: dict[str, list[dict]] = {}
+    for folder in sorted(p for p in FRONTEND_DATA_DIR.iterdir() if p.is_dir()):
+        entries = []
+        for f in sorted(folder.glob("*.json")):
+            meta = json.loads(f.read_text(encoding="utf-8"))
+            entries.append({
+                "file": f"{folder.name}/{f.name}",
+                "params": meta["params"],
+                "fetched_at": meta["fetched_at"],
+            })
+        manifest[folder.name] = entries
+    path = FRONTEND_DATA_DIR / "manifest.json"
+    path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return path

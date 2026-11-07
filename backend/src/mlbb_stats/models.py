@@ -8,3 +8,9 @@ class HeroRank:
     pick: float  # percent
     win: float   # percent
     ban: float   # percent
+
+@dataclass(frozen=True, slots=True)
+class SynergyEdge:
+    hero_id: int
+    partner_id: int
+    boost: float  # percentage points
