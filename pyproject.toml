@@ -1,0 +1,21 @@
+[project]
+name = "mlbb-stats"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "justizha", email = "alfathizhaaaaaaa@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+]
+
+[project.scripts]
+mlbb-stats = "mlbb_stats:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
