@@ -67,4 +67,6 @@ This project is unofficial. It is not affiliated with, endorsed by, sponsored by
 
 ## License
 
-TBD
+The code in this repository is released under the [BSD 3-Clause License](LICENSE).
+
+This license covers the DraftRoom source code only. Game data and assets belong to Moonton, and the data API is covered by its own license and terms (see Data source and credits above).
