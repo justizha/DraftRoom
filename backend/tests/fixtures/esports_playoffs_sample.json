@@ -1,0 +1,285 @@
+{
+ "bracket_image": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s18/Playoffs/bracket_day5_v1.png",
+ "seeds": [
+  {
+   "seed": 1,
+   "team": {
+    "name": "TLID",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/tlid-64.png"
+   },
+   "match_wl": {
+    "win": 12,
+    "lose": 4
+   }
+  },
+  {
+   "seed": 2,
+   "team": {
+    "name": "NAVI",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/navi-64.png"
+   },
+   "match_wl": {
+    "win": 12,
+    "lose": 4
+   }
+  },
+  {
+   "seed": 3,
+   "team": {
+    "name": "AE",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-64.png"
+   },
+   "match_wl": {
+    "win": 10,
+    "lose": 6
+   }
+  },
+  {
+   "seed": 4,
+   "team": {
+    "name": "BTR",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+   },
+   "match_wl": {
+    "win": 10,
+    "lose": 6
+   }
+  },
+  {
+   "seed": 5,
+   "team": {
+    "name": "EVOS",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/evos-64.png"
+   },
+   "match_wl": {
+    "win": 8,
+    "lose": 8
+   }
+  },
+  {
+   "seed": 6,
+   "team": {
+    "name": "ONIC",
+    "full_name": null,
+    "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-64.png"
+   },
+   "match_wl": {
+    "win": 7,
+    "lose": 9
+   }
+  }
+ ],
+ "days": [
+  {
+   "day": null,
+   "label": "Wednesday, 4 November 2026",
+   "matches": [
+    {
+     "match_id": "1108",
+     "start_at": "2026-11-04T07:00:00+00:00",
+     "local_time": "14:30",
+     "team1": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-64.png"
+     },
+     "team2": {
+      "name": "ONIC",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-64.png"
+     },
+     "score1": 3,
+     "score2": 1,
+     "replay_url": "https://www.youtube.com/watch?v=sFe5Tn3vPf0",
+     "round": "Round 1 Match 1",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team1"
+    },
+    {
+     "match_id": "1109",
+     "start_at": "2026-11-04T12:00:00+00:00",
+     "local_time": "19:15",
+     "team1": {
+      "name": "BTR",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+     },
+     "team2": {
+      "name": "EVOS",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/evos-64.png"
+     },
+     "score1": 3,
+     "score2": 2,
+     "replay_url": "https://www.youtube.com/watch?v=sFe5Tn3vPf0",
+     "round": "Round 1 Match 2",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team1"
+    }
+   ]
+  },
+  {
+   "day": null,
+   "label": "Thursday, 5 November 2026",
+   "matches": [
+    {
+     "match_id": "1110",
+     "start_at": "2026-11-05T07:00:00+00:00",
+     "local_time": "14:30",
+     "team1": {
+      "name": "NAVI",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/navi-64.png"
+     },
+     "team2": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-64.png"
+     },
+     "score1": 3,
+     "score2": 1,
+     "replay_url": "https://www.youtube.com/watch?v=n9d7HBZ-aGA",
+     "round": "Round 2 Match 1",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team1"
+    },
+    {
+     "match_id": "1111",
+     "start_at": "2026-11-05T12:00:00+00:00",
+     "local_time": "19:15",
+     "team1": {
+      "name": "TLID",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/tlid-64.png"
+     },
+     "team2": {
+      "name": "BTR",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+     },
+     "score1": 3,
+     "score2": 1,
+     "replay_url": "https://www.youtube.com/watch?v=n9d7HBZ-aGA",
+     "round": "Round 2 Match 2",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team1"
+    }
+   ]
+  },
+  {
+   "day": null,
+   "label": "Friday, 6 November 2026",
+   "matches": [
+    {
+     "match_id": "1112",
+     "start_at": "2026-11-06T07:00:00+00:00",
+     "local_time": "14:30",
+     "team1": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-64.png"
+     },
+     "team2": {
+      "name": "BTR",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+     },
+     "score1": 2,
+     "score2": 3,
+     "replay_url": "https://www.youtube.com/watch?v=PPcHejAbC2M",
+     "round": "Lower Bracket Semi Finals",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team2"
+    },
+    {
+     "match_id": "1113",
+     "start_at": "2026-11-06T12:00:00+00:00",
+     "local_time": "19:15",
+     "team1": {
+      "name": "NAVI",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/navi-64.png"
+     },
+     "team2": {
+      "name": "TLID",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/tlid-64.png"
+     },
+     "score1": 3,
+     "score2": 2,
+     "replay_url": null,
+     "round": "Upper Bracket Finals",
+     "best_of": 5,
+     "status": "finished",
+     "winner": "team1"
+    }
+   ]
+  },
+  {
+   "day": null,
+   "label": "Saturday, 7 November 2026",
+   "matches": [
+    {
+     "match_id": "1114",
+     "start_at": "2026-11-07T10:00:00+00:00",
+     "local_time": "17:30",
+     "team1": {
+      "name": "TLID",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/tlid-64.png"
+     },
+     "team2": {
+      "name": "BTR",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+     },
+     "score1": 3,
+     "score2": 4,
+     "replay_url": "https://www.youtube.com/watch?v=It7bA88tO40",
+     "round": "Lower Bracket Finals",
+     "best_of": 7,
+     "status": "finished",
+     "winner": "team2"
+    }
+   ]
+  },
+  {
+   "day": null,
+   "label": "Sunday, 8 November 2026",
+   "matches": [
+    {
+     "match_id": "1115",
+     "start_at": "2026-11-08T10:00:00+00:00",
+     "local_time": "17:30",
+     "team1": {
+      "name": "NAVI",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/navi-64.png"
+     },
+     "team2": {
+      "name": "BTR",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/btr-vit-64.png"
+     },
+     "score1": 3,
+     "score2": 4,
+     "replay_url": "https://www.youtube.com/watch?v=dfB4CGJq-qw",
+     "round": "Grand Finals",
+     "best_of": 7,
+     "status": "finished",
+     "winner": "team2"
+    }
+   ]
+  }
+ ]
+}

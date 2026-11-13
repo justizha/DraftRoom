@@ -1,0 +1,90 @@
+import dataclasses
+import gzip
+import json
+
+import httpx
+
+from mlbb_stats.datasets import ESPORTS_STANDINGS, HERO_RANK, PLAYOFFS
+from mlbb_stats.runner import run_all, run_one
+
+from .factories import make_match, make_page, make_playoffs, make_record
+
+
+def good_handler(request):
+    page = make_page([
+        make_record(88, "Masha", 0.003755, 0.603844, 0.203138, [(104, 0.037059), (53, 0.023378)]),
+        make_record(45, "Argus", 0.005135, 0.573815, 0.01026, [(51, 0.02994)]),
+    ])
+    return httpx.Response(200, json=page)
+
+
+def test_run_one_writes_json_and_raw(make_client, data_dirs):
+    raw_dir, out_dir = data_dirs
+    client, _ = make_client(good_handler)
+
+    run_one(client, HERO_RANK, {"days": "7", "rank": "mythic"})
+
+    payload = json.loads((out_dir / "hero_rank" / "7_mythic.json").read_text(encoding="utf-8"))
+    assert payload["params"] == {"days": "7", "rank": "mythic"}
+    assert len(payload["heroes"]) == 2
+    assert len(payload["synergy"]) == 3
+
+    raw_files = list(raw_dir.glob("*.json.gz"))
+    assert len(raw_files) == 1
+    with gzip.open(raw_files[0], "rt", encoding="utf-8") as f:
+        raw = json.load(f)
+    assert raw["params"] == {"days": "7", "rank": "mythic"}
+    assert raw["pages"]
+
+
+def test_run_all_keeps_going_and_reports_failures(make_client, data_dirs):
+    _, out_dir = data_dirs
+
+    def handler(request):
+        params = request.url.params
+        if params["days"] == "7" and params["rank"] == "mythic":
+            return httpx.Response(500)
+        return good_handler(request)
+
+    ds = dataclasses.replace(
+        HERO_RANK, grid={"days": ["1", "7"], "rank": ["all", "mythic"]}
+    )
+    client, _ = make_client(handler)
+
+    failed = run_all(client, ds, delay=0)
+
+    assert failed == [{"days": "7", "rank": "mythic"}]
+    manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
+    assert len(manifest["hero_rank"]) == 3
+
+def test_run_one_handles_unpaginated_templated_endpoint(make_client, data_dirs):
+    _, out_dir = data_dirs
+    paths, queries = [], []
+
+    def handler(request):
+        paths.append(request.url.path)
+        queries.append(dict(request.url.params))
+        page = make_playoffs(
+            [("TLID", 12, 4)],
+            [("Wed", [make_match("1108", "AE", "ONIC", 3, 1, "team1")])],
+        )
+        return httpx.Response(200, json=page)
+
+    client, _ = make_client(handler)
+    run_one(client, PLAYOFFS, {"league": "id"})
+
+    assert paths == ["/api/esports/id/playoffs"]
+    assert queries == [{}]  # league went into the path, nothing left for the query
+    payload = json.loads((out_dir / "esports_playoffs" / "id.json").read_text(encoding="utf-8"))
+    assert payload["params"] == {"league": "id"}
+    assert len(payload["matches"]) == 1
+
+def test_capture_only_dataset_saves_raw_but_no_output(make_client, data_dirs):
+    raw_dir, out_dir = data_dirs
+    ds = dataclasses.replace(ESPORTS_STANDINGS, capture_only=True)
+    client, _ = make_client(lambda request: httpx.Response(200, json={"anything": [1, 2, 3]}))
+
+    run_one(client, ds, {"league": "id"})
+
+    assert len(list(raw_dir.glob("esports_standings_id_*.json.gz"))) == 1
+    assert not (out_dir / "esports_standings").exists()

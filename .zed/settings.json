@@ -1,0 +1,11 @@
+{
+  "languages": {
+    "TypeScript": {
+      "format_on_save": "on",
+      "language_servers": ["vtsls", "!typescript-language-server", "..."]
+    },
+    "Vue.js": {
+      "language_servers": ["vue-language-server", "vtsls", "typescript-language-server", "..."]
+    }
+  }
+}
