@@ -1,0 +1,45 @@
+{
+ "code": 0,
+ "message": "OK",
+ "data": {
+  "records": [
+   {
+    "data": {
+     "hero": {
+      "data": {
+       "name": "Masha"
+      }
+     },
+     "hero_id": 88,
+     "relation": {
+      "assist": {
+       "target_hero_id": [
+        93,
+        19,
+        0
+       ]
+      },
+      "strong": {
+       "target_hero_id": [
+        15,
+        75,
+        0,
+        0
+       ]
+      },
+      "weak": {
+       "target_hero_id": [
+        17,
+        65,
+        0,
+        0
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "total": 1
+ },
+ "traceID": null
+}

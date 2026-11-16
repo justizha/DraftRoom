@@ -1,0 +1,67 @@
+{
+ "code": 0,
+ "message": "OK",
+ "data": {
+  "records": [
+   {
+    "_createdAt": 1719822297335,
+    "_id": "668267da061f5179ffb90944",
+    "_updatedAt": 1794514500280,
+    "data": {
+     "bigrank": "101",
+     "camp_type": "1",
+     "main_heroid": 88,
+     "match_type": "1",
+     "win_rate": [
+      {
+       "app_rate": 0.005293,
+       "ban_rate": 0.433091,
+       "date": "2026-11-11",
+       "win_rate": 0.586984
+      },
+      {
+       "app_rate": 0.005344,
+       "ban_rate": 0.44246,
+       "date": "2026-11-10",
+       "win_rate": 0.600394
+      },
+      {
+       "app_rate": 0.005432,
+       "ban_rate": 0.443394,
+       "date": "2026-11-09",
+       "win_rate": 0.605706
+      },
+      {
+       "app_rate": 0.00547,
+       "ban_rate": 0.441503,
+       "date": "2026-11-08",
+       "win_rate": 0.608214
+      },
+      {
+       "app_rate": 0.005475,
+       "ban_rate": 0.438538,
+       "date": "2026-11-07",
+       "win_rate": 0.609695
+      },
+      {
+       "app_rate": 0.005474,
+       "ban_rate": 0.43651,
+       "date": "2026-11-06",
+       "win_rate": 0.610524
+      },
+      {
+       "app_rate": 0.005478,
+       "ban_rate": 0.434391,
+       "date": "2026-11-05",
+       "win_rate": 0.610973
+      }
+     ]
+    },
+    "id": 158217,
+    "sourceId": 2674709
+   }
+  ],
+  "total": 1
+ },
+ "traceID": null
+}
