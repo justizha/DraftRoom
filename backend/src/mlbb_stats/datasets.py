@@ -2,6 +2,7 @@ from collections.abc import Callable
 from dataclasses import asdict, dataclass
 
 from .esports import parse_playoffs, parse_schedule, parse_standings
+from .heroes import parse_links, parse_relations, parse_trends
 from .rank import parse_rank, parse_synergy
 
 LEAGUES = ["id", "ph", "my", "kh"]
@@ -15,7 +16,9 @@ class Dataset:
     defaults: dict[str, str]
     build: Callable[[list[dict]], dict[str, list[dict]]]
     paginated: bool = True
-    capture_only: bool = False        # save raw responses only; no parsed output yet
+    capture_only: bool = False        # save raw responses only; no parsed output
+    per_hero: bool = False            # path has {hero_id}; one request per hero
+    delay: float = 0.5                # seconds between per-hero requests
 
 
 def _nothing(pages: list[dict]) -> dict[str, list[dict]]:
@@ -69,6 +72,64 @@ ESPORTS_SCHEDULE = Dataset(
     paginated=False,
 )
 
+
+def _links_builder(kind: str) -> Callable[[list[dict]], dict[str, list[dict]]]:
+    def build(pages: list[dict]) -> dict[str, list[dict]]:
+        return {"links": [asdict(x) for x in parse_links(pages, kind)]}
+
+    return build
+
+
+HERO_COUNTERS = Dataset(
+    name="hero_counters",
+    path="/api/heroes/{hero_id}/counters",
+    grid={},
+    defaults={},
+    build=_links_builder("counter"),
+    paginated=False,
+    per_hero=True,
+)
+
+HERO_COMPAT = Dataset(
+    name="hero_compat",
+    path="/api/heroes/{hero_id}/compatibility",
+    grid={},
+    defaults={},
+    build=_links_builder("compat"),
+    paginated=False,
+    per_hero=True,
+)
+
+HERO_RELATIONS = Dataset(
+    name="hero_relations",
+    path="/api/heroes/{hero_id}/relations",
+    grid={},
+    defaults={},
+    build=lambda pages: {"relations": [asdict(r) for r in parse_relations(pages)]},
+    paginated=False,
+    per_hero=True,
+)
+
+HERO_TRENDS = Dataset(
+    name="hero_trends",
+    path="/api/heroes/{hero_id}/trends",
+    grid={},
+    defaults={},
+    build=lambda pages: {"trends": [asdict(p) for p in parse_trends(pages)]},
+    paginated=False,
+    per_hero=True,
+)
+
 DATASETS = {
-    d.name: d for d in [HERO_RANK, PLAYOFFS, ESPORTS_STANDINGS, ESPORTS_SCHEDULE]
+    d.name: d
+    for d in [
+        HERO_RANK,
+        PLAYOFFS,
+        ESPORTS_STANDINGS,
+        ESPORTS_SCHEDULE,
+        HERO_COUNTERS,
+        HERO_COMPAT,
+        HERO_RELATIONS,
+        HERO_TRENDS,
+    ]
 }

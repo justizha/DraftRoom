@@ -4,10 +4,10 @@ import json
 
 import httpx
 
-from mlbb_stats.datasets import ESPORTS_STANDINGS, HERO_RANK, PLAYOFFS
+from mlbb_stats.datasets import ESPORTS_STANDINGS, HERO_RANK, HERO_TRENDS, PLAYOFFS
 from mlbb_stats.runner import run_all, run_one
 
-from .factories import make_match, make_page, make_playoffs, make_record
+from .factories import make_match, make_page, make_playoffs, make_record, make_trend
 
 
 def good_handler(request):
@@ -88,3 +88,31 @@ def test_capture_only_dataset_saves_raw_but_no_output(make_client, data_dirs):
 
     assert len(list(raw_dir.glob("esports_standings_id_*.json.gz"))) == 1
     assert not (out_dir / "esports_standings").exists()
+
+def test_per_hero_dataset_fetches_each_hero_and_reports_skipped(make_client, data_dirs):
+    _, out_dir = data_dirs
+    paths = []
+
+    def handler(request):
+        path = request.url.path
+        paths.append(path)
+        if path == "/api/heroes/rank":
+            return good_handler(request)  # roster: heroes 88 and 45
+        if path == "/api/heroes/45/trends":
+            return httpx.Response(404)
+        return httpx.Response(
+            200, json=make_trend(88, [("2026-11-11", 0.005, 0.6, 0.4)])
+        )
+
+    ds = dataclasses.replace(HERO_TRENDS, delay=0)
+    client, _ = make_client(handler)
+
+    run_one(client, ds, {})
+
+    assert "/api/heroes/88/trends" in paths
+    assert "/api/heroes/45/trends" in paths
+    payload = json.loads(
+        (out_dir / "hero_trends" / "default.json").read_text(encoding="utf-8")
+    )
+    assert payload["skipped"] == [45]
+    assert len(payload["trends"]) == 1

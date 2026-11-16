@@ -52,3 +52,45 @@ def make_playoffs(seeds, days):
         ],
         "days": [{"day": None, "label": label, "matches": ms} for label, ms in days],
     }
+
+def make_links(hero_id, partners, bigrank="101", camp_type="1"):
+    """partners: (other_id, boost, other_win, other_pick)"""
+    return make_page([{"data": {
+        "bigrank": bigrank,
+        "camp_type": camp_type,
+        "main_heroid": hero_id,
+        "sub_hero": [
+            {
+                "heroid": other,
+                "hero_index": i,
+                "increase_win_rate": boost,
+                "hero_win_rate": win,
+                "hero_appearance_rate": pick,
+            }
+            for i, (other, boost, win, pick) in enumerate(partners, 1)
+        ],
+    }}])
+
+
+def make_relations(hero_id, assist=(), strong=(), weak=()):
+    return make_page([{"data": {
+        "hero": {"data": {"name": "X"}},
+        "hero_id": hero_id,
+        "relation": {
+            "assist": {"target_hero_id": list(assist)},
+            "strong": {"target_hero_id": list(strong)},
+            "weak": {"target_hero_id": list(weak)},
+        },
+    }}])
+
+
+def make_trend(hero_id, points, bigrank="101"):
+    """points: (date, pick, win, ban)"""
+    return make_page([{"data": {
+        "bigrank": bigrank,
+        "main_heroid": hero_id,
+        "win_rate": [
+            {"date": d, "app_rate": pick, "win_rate": win, "ban_rate": ban}
+            for d, pick, win, ban in points
+        ],
+    }}])

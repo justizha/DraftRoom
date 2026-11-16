@@ -15,9 +15,11 @@ def cmd_export(args: argparse.Namespace) -> None:
         run_one(client, ds, params)
     rebuild_manifest()
 
-
 def cmd_export_all(args: argparse.Namespace) -> None:
-    names = [args.dataset] if args.dataset else list(DATASETS)
+    if args.dataset:
+        names = [args.dataset]
+    else:
+        names = [n for n, d in DATASETS.items() if args.with_per_hero or not d.per_hero]
     with ArenaClient() as client:
         for name in names:
             run_all(client, DATASETS[name], delay=args.delay)
@@ -47,6 +49,10 @@ def main() -> None:
     export_all = sub.add_parser("export-all", help="fetch every combination (all datasets by default)")
     export_all.add_argument("--dataset", choices=list(DATASETS))
     export_all.add_argument("--delay", type=float, default=1.0)
+    export_all.add_argument(
+        "--with-per-hero", action="store_true",
+        help="also run per-hero datasets (hundreds of requests)",
+    )
     export_all.set_defaults(func=cmd_export_all)
 
     chart = sub.add_parser("chart", help="open the hero meta scatter chart in the browser")

@@ -52,4 +52,30 @@ class StandingRow:
     game_wins: int
     game_losses: int
 
+@dataclass(frozen=True, slots=True)
+class HeroLink:
+    hero_id: int
+    other_id: int
+    kind: str          # "counter" or "compat", from the endpoint it came from
+    boost: float       # increase_win_rate as percentage points (meaning unverified)
+    other_win: float   # percent
+    other_pick: float  # percent
+    rank_code: str     # the API's "bigrank" value
+
+
+@dataclass(frozen=True, slots=True)
+class HeroRelation:
+    hero_id: int
+    kind: str          # "assist", "strong" or "weak"
+    target_id: int
+
+
+@dataclass(frozen=True, slots=True)
+class HeroTrendPoint:
+    hero_id: int
+    date: str
+    pick: float
+    win: float
+    ban: float
+    rank_code: str
     

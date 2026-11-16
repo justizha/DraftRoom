@@ -66,3 +66,13 @@ def schedule_sample() -> dict:
     if not path.exists():
         pytest.skip("copy data/probe/api_esports_id_schedule.json to tests/fixtures/esports_schedule_sample.json")
     return json.loads(path.read_text(encoding="utf-8"))
+
+@pytest.fixture
+def load_sample():
+    def _load(name: str) -> dict:
+        path = FIXTURES / f"{name}.json"
+        if not path.exists():
+            pytest.skip(f"missing tests/fixtures/{name}.json (copy it from data/probe/)")
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    return _load
