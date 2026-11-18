@@ -4,7 +4,7 @@ from .client import ArenaClient
 from .models import HeroRank, SynergyEdge
 
 DAYS = ["1", "3", "7", "15", "30"]
-RANKS = ["all", "epic", "legend", "mythic", "honor", "glory"]
+RANK_CODES = {"101": "all", "5": "epic", "6": "legend", "7": "mythic", "8": "honor", "9": "glory"}
 
 
 def _records(pages: list[dict]):

@@ -5,6 +5,7 @@ import httpx
 
 from .client import ArenaClient
 from .esports import parse_match_details, parse_playoffs, parse_schedule
+from .pro_stats import hero_stats, player_hero_stats, team_hero_stats
 from .storage import (
     cached_match_ids,
     load_cached_matches,
@@ -40,13 +41,26 @@ def sync_matches(client: ArenaClient, league: str, delay: float = 0.5) -> list[s
             print(f"  skip match {match_id}: {e}")
         time.sleep(delay)
 
-    team_games, player_games = parse_match_details(load_cached_matches(league))
+    bodies = load_cached_matches(league)
+    team_games, player_games = parse_match_details(bodies)
+    fetched_at = utc_now().isoformat()
+    params = {"league": league}
+
     write_dataset("esports_matches", league, {
-        "fetched_at": utc_now().isoformat(),
-        "params": {"league": league},
+        "fetched_at": fetched_at,
+        "params": params,
         "skipped": skipped,
         "team_games": [asdict(t) for t in team_games],
         "player_games": [asdict(p) for p in player_games],
+    })
+    write_dataset("esports_pro_stats", league, {
+        "fetched_at": fetched_at,
+        "params": params,
+        "matches": len(bodies),
+        "games": len({(t.match_id, t.game) for t in team_games}),
+        "heroes": hero_stats(player_games),
+        "team_heroes": team_hero_stats(player_games),
+        "player_heroes": player_hero_stats(player_games),
     })
     print(
         f"ok    esports_matches {league}: {len(todo) - len(skipped)} new, "

@@ -2,7 +2,8 @@ import copy
 
 import pytest
 
-from mlbb_stats.rank import parse_rank, parse_synergy
+from mlbb_stats.datasets import HERO_RANK
+from mlbb_stats.rank import RANK_CODES, parse_rank, parse_synergy
 
 from .factories import make_page, make_record
 
@@ -64,3 +65,6 @@ def test_real_sample_still_parses(rank_sample):
         assert 0 <= h.win <= 100
         assert 0 <= h.ban <= 100
     assert 0 < len(edges) <= 5 * len(heroes)
+
+def test_rank_codes_cover_every_rank_filter():
+    assert set(RANK_CODES.values()) == set(HERO_RANK.grid["rank"])

@@ -116,6 +116,12 @@ def test_sync_fetches_only_missing_finished_matches(make_client, data_dirs):
     assert {t["match_id"] for t in payload["team_games"]} == {"1", "3"}
     assert len(payload["player_games"]) == 4
 
+    stats = json.loads((out_dir / "esports_pro_stats" / "id.json").read_text(encoding="utf-8"))
+    assert stats["matches"] == 2
+    assert stats["games"] == 2
+    cici = next(h for h in stats["heroes"] if h["hero_key"] == "cici")
+    assert (cici["games"], cici["wins"], cici["pick_rate"]) == (2, 2, 100.0)
+
 
 def test_sync_reports_failed_match_and_retries_next_run(make_client, data_dirs):
     _, out_dir = data_dirs
