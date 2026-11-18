@@ -1,0 +1,2445 @@
+{
+ "match_id": "1108",
+ "games": [
+  {
+   "number": 1,
+   "duration": "24:23",
+   "duration_estimate": null,
+   "duration_estimate_seconds": null,
+   "timeline_minutes": [],
+   "teams": [
+    {
+     "team": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-256.png"
+     },
+     "winner": false,
+     "kills": 11,
+     "stats": {},
+     "players": [
+      {
+       "name": "Nino",
+       "hero": {
+        "name": "cici",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F256%2F0913143393900.png"
+       },
+       "kills": 0,
+       "deaths": 5,
+       "assists": 3,
+       "kda": 0.6,
+       "items": [
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "2302",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2302.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dd1583ec120890aa1ca2e1fca77db7e3c92622a9d2c8ef1333a1d86b2ab14f128"
+        },
+        {
+         "id": "3009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dee390b1d873bb1c00f9c41e194d62104ec8e0bb2a36e1520c0afb0a3f4c554a5"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "3204",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3204.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0a6874cfa17beb25500ebfb086d7576f896c02dcb6beacf7ffda824be9a88094"
+        },
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        }
+       ],
+       "gold": 13884,
+       "damage_dealt": 68261,
+       "damage_taken": 134877,
+       "tower_damage": 5438,
+       "item_sequence": []
+      },
+      {
+       "name": "Yazukee",
+       "hero": {
+        "name": "Nolan",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F122.png"
+       },
+       "kills": 3,
+       "deaths": 1,
+       "assists": 6,
+       "kda": 9.0,
+       "items": [
+        {
+         "id": "3008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbdf25c5707b7e299da8d377dcdc1fc28ee11bcaf15ae926c95530476cfa49f1d"
+        },
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "3007",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3007.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D880190933d467a7ad4c4a40a4bff4bcda9b11ac2bca53bb9e14c262293febd02"
+        },
+        {
+         "id": "3009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dee390b1d873bb1c00f9c41e194d62104ec8e0bb2a36e1520c0afb0a3f4c554a5"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        }
+       ],
+       "emblem": {
+        "id": "20005",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20005.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        },
+        {
+         "id": "131",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F131.png"
+        }
+       ],
+       "gold": 17336,
+       "damage_dealt": 80811,
+       "damage_taken": 38491,
+       "tower_damage": 2627,
+       "item_sequence": []
+      },
+      {
+       "name": "Hijumee",
+       "hero": {
+        "name": "Valir",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F57.png"
+       },
+       "kills": 2,
+       "deaths": 1,
+       "assists": 8,
+       "kda": 10.0,
+       "items": [
+        {
+         "id": "3108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dca7e938d4db4e60e0c29741df44303f7994cf159f6dab9ad850f5b8a273435ad"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "3104",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3104.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Def825f5857f465cfc37e19f008e36f06d2c32dd22116dfab81578f0cafbe2cbf"
+        },
+        {
+         "id": "2112",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1620350626880.png"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "611",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F611.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "131",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F131.png"
+        }
+       ],
+       "gold": 12779,
+       "damage_dealt": 86998,
+       "damage_taken": 65574,
+       "tower_damage": 1344,
+       "item_sequence": []
+      },
+      {
+       "name": "alekk",
+       "hero": {
+        "name": "Kalea",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F253%2F3015102929805.png"
+       },
+       "kills": 0,
+       "deaths": 5,
+       "assists": 9,
+       "kda": 1.8,
+       "items": [
+        {
+         "id": "3109",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3109.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T113139Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D26735e519fe72ba42ef9269a86326585c4941bcdbb98d05af11207e4bfb55f46"
+        },
+        {
+         "id": "3521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3521.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df13ed233d4f2a8b15c7e27cd01f007fbcd60ed55b081a67182db276aac3eccc9"
+        },
+        {
+         "id": "3202",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3202.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85f573c67a73bfd61c855b5e277ce8f799a1485c2f506c7addee3a6531bd5f59"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 11928,
+       "damage_dealt": 23045,
+       "damage_taken": 213400,
+       "tower_damage": 0,
+       "item_sequence": []
+      },
+      {
+       "name": "Arfy",
+       "hero": {
+        "name": "Obsidia",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F1010583049059.png"
+       },
+       "kills": 6,
+       "deaths": 4,
+       "assists": 1,
+       "kda": 1.75,
+       "items": [
+        {
+         "id": "2014",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F248%2F1620330467641.png"
+        },
+        {
+         "id": "2009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D74434b26b07f93e365c7f9732bfead57d1a67277d7d66948b7312570836d35a6"
+        },
+        {
+         "id": "2008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Deeb96c0884394807a6e611faf2c9c38218468554e0158be79754137c405ecec1"
+        },
+        {
+         "id": "2006",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2006.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D30987cf40c12d4da0c329dfe6840ec2a9bf4b2be0782b884c37d792392942564"
+        },
+        {
+         "id": "3015",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1620354227288.png"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "132",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F132.png"
+        }
+       ],
+       "gold": 16385,
+       "damage_dealt": 62498,
+       "damage_taken": 61580,
+       "tower_damage": 14999,
+       "item_sequence": []
+      }
+     ]
+    },
+    {
+     "team": {
+      "name": "ONIC",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-256.png"
+     },
+     "winner": true,
+     "kills": 16,
+     "stats": {},
+     "players": [
+      {
+       "name": "Lutpi",
+       "hero": {
+        "name": "Alice",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F253%2F3015072019610.png"
+       },
+       "kills": 0,
+       "deaths": 3,
+       "assists": 11,
+       "kda": 3.67,
+       "items": [
+        {
+         "id": "2301",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2301.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db6902e946aa898cdb765c0ff10434e3762faf1bbc21b450bcc5b3bcfcbfc8459"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "3202",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3202.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85f573c67a73bfd61c855b5e277ce8f799a1485c2f506c7addee3a6531bd5f59"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        }
+       ],
+       "gold": 12586,
+       "damage_dealt": 43635,
+       "damage_taken": 239705,
+       "tower_damage": 664,
+       "item_sequence": []
+      },
+      {
+       "name": "Kairi",
+       "hero": {
+        "name": "Aulus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F108.png"
+       },
+       "kills": 2,
+       "deaths": 0,
+       "assists": 9,
+       "kda": 11.0,
+       "items": [
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "3012",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3012.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df1596ac36ee153ac6f316720fbbc73d4cc8d16eaa3262161d850a01366cddc86"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "2208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3De492b3352082ecc8dfd7b1ac921e4feeadd52e3c6ef10311887005c7c955fa3f"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        },
+        {
+         "id": "112",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F112.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        }
+       ],
+       "gold": 17858,
+       "damage_dealt": 54861,
+       "damage_taken": 130623,
+       "tower_damage": 3630,
+       "item_sequence": []
+      },
+      {
+       "name": "Killuaa",
+       "hero": {
+        "name": "Yve",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F258%2F0614111099937.png"
+       },
+       "kills": 3,
+       "deaths": 2,
+       "assists": 10,
+       "kda": 6.5,
+       "items": [
+        {
+         "id": "3108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dca7e938d4db4e60e0c29741df44303f7994cf159f6dab9ad850f5b8a273435ad"
+        },
+        {
+         "id": "3102",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3102.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D33546ad1ec352e5bcb83d16a689d6602836821f7d61ae12f8440ea3e185bc179"
+        },
+        {
+         "id": "3101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5d2a4d0e43f081f1583c51afebfbcac85ede4caed22b873a41ff35dec6002efd"
+        },
+        {
+         "id": "2201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85cd88f2f2501625fe19bc0ead1b01a314324ae560489693d47aabf586b332d8"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "2112",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1620350626880.png"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "131",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F131.png"
+        },
+        {
+         "id": "511",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F511.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        }
+       ],
+       "gold": 14135,
+       "damage_dealt": 88394,
+       "damage_taken": 54431,
+       "tower_damage": 4951,
+       "item_sequence": []
+      },
+      {
+       "name": "Kiboy",
+       "hero": {
+        "name": "Atlas",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F93.png"
+       },
+       "kills": 0,
+       "deaths": 6,
+       "assists": 12,
+       "kda": 2.0,
+       "items": [
+        {
+         "id": "3202",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3202.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85f573c67a73bfd61c855b5e277ce8f799a1485c2f506c7addee3a6531bd5f59"
+        },
+        {
+         "id": "3561",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3561.png"
+        },
+        {
+         "id": "2206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D8e25d982b412250964ca4bc0d6a2c8c40fa7fad66b3a2d939d42c71579d79b06"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6dffa9a54cdef019bbb747ac25c849e882e3b8f15993fb8b33bef8bf00882457"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "121",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F121.png"
+        }
+       ],
+       "gold": 12421,
+       "damage_dealt": 15224,
+       "damage_taken": 169658,
+       "tower_damage": 561,
+       "item_sequence": []
+      },
+      {
+       "name": "Kelra",
+       "hero": {
+        "name": "Kimmy",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F71.png"
+       },
+       "kills": 11,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 15.0,
+       "items": [
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "2014",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F248%2F1620330467641.png"
+        },
+        {
+         "id": "2108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T112705Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dc26158c9309738dbe98d85dba5bce681e7c36780deb63003635f8a5f56aaa772"
+        },
+        {
+         "id": "3102",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3102.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D33546ad1ec352e5bcb83d16a689d6602836821f7d61ae12f8440ea3e185bc179"
+        },
+        {
+         "id": "3101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5d2a4d0e43f081f1583c51afebfbcac85ede4caed22b873a41ff35dec6002efd"
+        },
+        {
+         "id": "3103",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3103.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T111331Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D847a5b97d96b18c1027cfe53ea9f99d756a27459d0dd01c16ae0f38aaa0995ac"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "1231",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F1231.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        }
+       ],
+       "gold": 20042,
+       "damage_dealt": 119890,
+       "damage_taken": 43659,
+       "tower_damage": 16057,
+       "item_sequence": []
+      }
+     ]
+    }
+   ],
+   "highlights": [],
+   "screenshots": []
+  },
+  {
+   "number": 2,
+   "duration": "14:45",
+   "duration_estimate": null,
+   "duration_estimate_seconds": null,
+   "timeline_minutes": [],
+   "teams": [
+    {
+     "team": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-256.png"
+     },
+     "winner": true,
+     "kills": 15,
+     "stats": {},
+     "players": [
+      {
+       "name": "Nino",
+       "hero": {
+        "name": "Sora",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2512%2F1717443916579.png"
+       },
+       "kills": 2,
+       "deaths": 3,
+       "assists": 7,
+       "kda": 3.0,
+       "items": [
+        {
+         "id": "2201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85cd88f2f2501625fe19bc0ead1b01a314324ae560489693d47aabf586b332d8"
+        },
+        {
+         "id": "2302",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2302.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dd1583ec120890aa1ca2e1fca77db7e3c92622a9d2c8ef1333a1d86b2ab14f128"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6dffa9a54cdef019bbb747ac25c849e882e3b8f15993fb8b33bef8bf00882457"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 7992,
+       "damage_dealt": 31343,
+       "damage_taken": 67121,
+       "tower_damage": 716,
+       "item_sequence": []
+      },
+      {
+       "name": "Yazukee",
+       "hero": {
+        "name": "Aulus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F108.png"
+       },
+       "kills": 4,
+       "deaths": 3,
+       "assists": 8,
+       "kda": 4.0,
+       "items": [
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "3012",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3012.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df1596ac36ee153ac6f316720fbbc73d4cc8d16eaa3262161d850a01366cddc86"
+        },
+        {
+         "id": "1001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T095915Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6750c15cf7304fd60672022634215312a424ef01caf574a666e39e6e222b4410"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "2208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3De492b3352082ecc8dfd7b1ac921e4feeadd52e3c6ef10311887005c7c955fa3f"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        },
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        }
+       ],
+       "gold": 10347,
+       "damage_dealt": 50473,
+       "damage_taken": 78900,
+       "tower_damage": 3405,
+       "item_sequence": []
+      },
+      {
+       "name": "Hijumee",
+       "hero": {
+        "name": "Zhuxin",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F258%2F0614081359683.png"
+       },
+       "kills": 2,
+       "deaths": 0,
+       "assists": 12,
+       "kda": 14.0,
+       "items": [
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "2105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T094627Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dd3f77153438a429e499343315f69aad67fd53f32901906522fa686a40644052a"
+        },
+        {
+         "id": "2301",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2301.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db6902e946aa898cdb765c0ff10434e3762faf1bbc21b450bcc5b3bcfcbfc8459"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "3104",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3104.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Def825f5857f465cfc37e19f008e36f06d2c32dd22116dfab81578f0cafbe2cbf"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        },
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        }
+       ],
+       "gold": 7687,
+       "damage_dealt": 48833,
+       "damage_taken": 37137,
+       "tower_damage": 2820,
+       "item_sequence": []
+      },
+      {
+       "name": "alekk",
+       "hero": {
+        "name": "Kalea",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F253%2F3015102929805.png"
+       },
+       "kills": 1,
+       "deaths": 3,
+       "assists": 13,
+       "kda": 4.67,
+       "items": [
+        {
+         "id": "2206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D8e25d982b412250964ca4bc0d6a2c8c40fa7fad66b3a2d939d42c71579d79b06"
+        },
+        {
+         "id": "3521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3521.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df13ed233d4f2a8b15c7e27cd01f007fbcd60ed55b081a67182db276aac3eccc9"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 8257,
+       "damage_dealt": 32347,
+       "damage_taken": 74957,
+       "tower_damage": 3097,
+       "item_sequence": []
+      },
+      {
+       "name": "Arfy",
+       "hero": {
+        "name": "Clint",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F13.png"
+       },
+       "kills": 6,
+       "deaths": 1,
+       "assists": 5,
+       "kda": 11.0,
+       "items": [
+        {
+         "id": "2303",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2303.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D4201fd92fcd3b236b86d083961978330db9567126448a9ae6a96cbf280355909"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        },
+        {
+         "id": "3008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbdf25c5707b7e299da8d377dcdc1fc28ee11bcaf15ae926c95530476cfa49f1d"
+        },
+        {
+         "id": "2001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T092958Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5e6bcb5c7baacc3d5f4b81db1348803cf62beb900e13f49207d9754b872c1de5"
+        },
+        {
+         "id": "3015",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1620354227288.png"
+        },
+        {
+         "id": "2011",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2011.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D9290658600ddc4396830f2ae7b1f6eb083edb551a429772ea20d9eee542900af"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "1221",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F1221.png"
+        },
+        {
+         "id": "131",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F131.png"
+        }
+       ],
+       "gold": 11400,
+       "damage_dealt": 57707,
+       "damage_taken": 22111,
+       "tower_damage": 13698,
+       "item_sequence": []
+      }
+     ]
+    },
+    {
+     "team": {
+      "name": "ONIC",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-256.png"
+     },
+     "winner": false,
+     "kills": 10,
+     "stats": {},
+     "players": [
+      {
+       "name": "Lutpi",
+       "hero": {
+        "name": "Uranus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F59.png"
+       },
+       "kills": 0,
+       "deaths": 4,
+       "assists": 5,
+       "kda": 1.25,
+       "items": [
+        {
+         "id": "2301",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2301.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db6902e946aa898cdb765c0ff10434e3762faf1bbc21b450bcc5b3bcfcbfc8459"
+        },
+        {
+         "id": "2206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D8e25d982b412250964ca4bc0d6a2c8c40fa7fad66b3a2d939d42c71579d79b06"
+        },
+        {
+         "id": "3204",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3204.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0a6874cfa17beb25500ebfb086d7576f896c02dcb6beacf7ffda824be9a88094"
+        },
+        {
+         "id": "1203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T075605Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5a23e9891520641f6c03b86699f23abd420f8ce3e17f076e9aa28439ba8fee0f"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "2201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85cd88f2f2501625fe19bc0ead1b01a314324ae560489693d47aabf586b332d8"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F521.png"
+        }
+       ],
+       "gold": 6815,
+       "damage_dealt": 42647,
+       "damage_taken": 159926,
+       "tower_damage": 1520,
+       "item_sequence": []
+      },
+      {
+       "name": "Kairi",
+       "hero": {
+        "name": "Nolan",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F122.png"
+       },
+       "kills": 9,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 5.0,
+       "items": [
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "3008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbdf25c5707b7e299da8d377dcdc1fc28ee11bcaf15ae926c95530476cfa49f1d"
+        },
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "3009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dee390b1d873bb1c00f9c41e194d62104ec8e0bb2a36e1520c0afb0a3f4c554a5"
+        },
+        {
+         "id": "3007",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3007.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D880190933d467a7ad4c4a40a4bff4bcda9b11ac2bca53bb9e14c262293febd02"
+        },
+        {
+         "id": "2103",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2103.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T105716Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df51975f464afd60ec0d347bbfa9b423687928936b0f98d338b23816d3706ae91"
+        }
+       ],
+       "emblem": {
+        "id": "20005",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20005.png"
+       },
+       "talents": [
+        {
+         "id": "631",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F631.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        }
+       ],
+       "gold": 11462,
+       "damage_dealt": 67917,
+       "damage_taken": 41822,
+       "tower_damage": 3244,
+       "item_sequence": []
+      },
+      {
+       "name": "Killuaa",
+       "hero": {
+        "name": "Kimmy",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F71.png"
+       },
+       "kills": 0,
+       "deaths": 2,
+       "assists": 8,
+       "kda": 4.0,
+       "items": [
+        {
+         "id": "2304",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2304.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D86184a4704ebde2461263de10cb2835c7e498ec84556220365acc957018b31bf"
+        },
+        {
+         "id": "1105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df7141f9b7e9dbbee1d9d39a8fd7aa93557aa895062cf9121edcd32f00e95e597"
+        },
+        {
+         "id": "2014",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F248%2F1620330467641.png"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "2108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T112705Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dc26158c9309738dbe98d85dba5bce681e7c36780deb63003635f8a5f56aaa772"
+        },
+        {
+         "id": "2101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D89ce355af73c8028e5fabff2c52be2b513386c0dc531a4add92d52af2588ae63"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "1231",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F1231.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        }
+       ],
+       "gold": 7786,
+       "damage_dealt": 38337,
+       "damage_taken": 36292,
+       "tower_damage": 62,
+       "item_sequence": []
+      },
+      {
+       "name": "Kiboy",
+       "hero": {
+        "name": "Belerick",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F258%2F0614104933588.png"
+       },
+       "kills": 1,
+       "deaths": 6,
+       "assists": 6,
+       "kda": 1.17,
+       "items": [
+        {
+         "id": "3561",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3561.png"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3206",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3206.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6dffa9a54cdef019bbb747ac25c849e882e3b8f15993fb8b33bef8bf00882457"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "321",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F321.png"
+        }
+       ],
+       "gold": 7124,
+       "damage_dealt": 29102,
+       "damage_taken": 127284,
+       "tower_damage": 0,
+       "item_sequence": []
+      },
+      {
+       "name": "Kelra",
+       "hero": {
+        "name": "Chou",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F26.png"
+       },
+       "kills": 0,
+       "deaths": 1,
+       "assists": 5,
+       "kda": 5.0,
+       "items": [
+        {
+         "id": "2301",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2301.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db6902e946aa898cdb765c0ff10434e3762faf1bbc21b450bcc5b3bcfcbfc8459"
+        },
+        {
+         "id": "2001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T092958Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5e6bcb5c7baacc3d5f4b81db1348803cf62beb900e13f49207d9754b872c1de5"
+        },
+        {
+         "id": "1001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T095915Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6750c15cf7304fd60672022634215312a424ef01caf574a666e39e6e222b4410"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "121",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F121.png"
+        }
+       ],
+       "gold": 8981,
+       "damage_dealt": 12687,
+       "damage_taken": 49434,
+       "tower_damage": 13962,
+       "item_sequence": []
+      }
+     ]
+    }
+   ],
+   "highlights": [],
+   "screenshots": []
+  },
+  {
+   "number": 3,
+   "duration": "18:41",
+   "duration_estimate": null,
+   "duration_estimate_seconds": null,
+   "timeline_minutes": [],
+   "teams": [
+    {
+     "team": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-256.png"
+     },
+     "winner": true,
+     "kills": 14,
+     "stats": {},
+     "players": [
+      {
+       "name": "Nino",
+       "hero": {
+        "name": "Carmilla",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F252%2F1317582665675.jpg"
+       },
+       "kills": 0,
+       "deaths": 3,
+       "assists": 12,
+       "kda": 4.0,
+       "items": [
+        {
+         "id": "3202",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3202.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85f573c67a73bfd61c855b5e277ce8f799a1485c2f506c7addee3a6531bd5f59"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T105220Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0f9e37b631f1ef4529d887d24a6ef3b7b705bd3639ed997f161f5b824377e583"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "321",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F321.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 9395,
+       "damage_dealt": 16538,
+       "damage_taken": 133097,
+       "tower_damage": 1125,
+       "item_sequence": []
+      },
+      {
+       "name": "Yazukee",
+       "hero": {
+        "name": "Hirara",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F266%2F1810181178495.png"
+       },
+       "kills": 4,
+       "deaths": 2,
+       "assists": 7,
+       "kda": 5.5,
+       "items": [
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "3013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3013.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db700d359f166744d147d2e7c18b1c6b2851e8cd9322dd2c055887550fc8e291d"
+        },
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "3009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dee390b1d873bb1c00f9c41e194d62104ec8e0bb2a36e1520c0afb0a3f4c554a5"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        }
+       ],
+       "emblem": {
+        "id": "20005",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20005.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        },
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        }
+       ],
+       "gold": 13590,
+       "damage_dealt": 73814,
+       "damage_taken": 41691,
+       "tower_damage": 666,
+       "item_sequence": []
+      },
+      {
+       "name": "Hijumee",
+       "hero": {
+        "name": "Eudora",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F15.png"
+       },
+       "kills": 5,
+       "deaths": 3,
+       "assists": 7,
+       "kda": 4.0,
+       "items": [
+        {
+         "id": "3111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3111.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da63fa25a26fca3f0916190665af11314dc8c0145d70685487ef3bfdf810acc5e"
+        },
+        {
+         "id": "3101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D5d2a4d0e43f081f1583c51afebfbcac85ede4caed22b873a41ff35dec6002efd"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "2107",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2107.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da5e109690ca28f7d0512e6257c7182047fca169ba1f64e7ef7ea62c689c39d74"
+        },
+        {
+         "id": "2101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D89ce355af73c8028e5fabff2c52be2b513386c0dc531a4add92d52af2588ae63"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "611",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F611.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        },
+        {
+         "id": "631",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F631.png"
+        }
+       ],
+       "gold": 10822,
+       "damage_dealt": 46400,
+       "damage_taken": 38755,
+       "tower_damage": 4488,
+       "item_sequence": []
+      },
+      {
+       "name": "alekk",
+       "hero": {
+        "name": "Kalea",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F253%2F3015102929805.png"
+       },
+       "kills": 0,
+       "deaths": 4,
+       "assists": 10,
+       "kda": 2.5,
+       "items": [
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        },
+        {
+         "id": "3521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3521.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df13ed233d4f2a8b15c7e27cd01f007fbcd60ed55b081a67182db276aac3eccc9"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "1202",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1202.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073333Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Ddd46c225388314636aa7ea2b0b5fda53fed08d5e0d07e09861e9ead202d83417"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 9874,
+       "damage_dealt": 21505,
+       "damage_taken": 112103,
+       "tower_damage": 2061,
+       "item_sequence": []
+      },
+      {
+       "name": "Arfy",
+       "hero": {
+        "name": "Claude",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F65.png"
+       },
+       "kills": 5,
+       "deaths": 0,
+       "assists": 6,
+       "kda": 11.0,
+       "items": [
+        {
+         "id": "3005",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3005.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T101028Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D80ffb2f638f1fbc5e7ac0f2601b8c48efd98cba10a9e57ab5b181aefb6ccd313"
+        },
+        {
+         "id": "2009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D74434b26b07f93e365c7f9732bfead57d1a67277d7d66948b7312570836d35a6"
+        },
+        {
+         "id": "3012",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3012.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df1596ac36ee153ac6f316720fbbc73d4cc8d16eaa3262161d850a01366cddc86"
+        },
+        {
+         "id": "2008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Deeb96c0884394807a6e611faf2c9c38218468554e0158be79754137c405ecec1"
+        },
+        {
+         "id": "2006",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2006.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D30987cf40c12d4da0c329dfe6840ec2a9bf4b2be0782b884c37d792392942564"
+        },
+        {
+         "id": "3015",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1620354227288.png"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "132",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F132.png"
+        }
+       ],
+       "gold": 14668,
+       "damage_dealt": 98575,
+       "damage_taken": 50027,
+       "tower_damage": 24306,
+       "item_sequence": []
+      }
+     ]
+    },
+    {
+     "team": {
+      "name": "ONIC",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-256.png"
+     },
+     "winner": false,
+     "kills": 12,
+     "stats": {},
+     "players": [
+      {
+       "name": "Lutpi",
+       "hero": {
+        "name": "Barats",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F259%2F1811260718385.png"
+       },
+       "kills": 0,
+       "deaths": 3,
+       "assists": 9,
+       "kda": 3.0,
+       "items": [
+        {
+         "id": "2302",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2302.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dd1583ec120890aa1ca2e1fca77db7e3c92622a9d2c8ef1333a1d86b2ab14f128"
+        },
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "2203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T091843Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0ab817efacc0ccdf74c567ea1d88d5688ffd733777bd95d163bf355e05018f42"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        },
+        {
+         "id": "2107",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2107.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da5e109690ca28f7d0512e6257c7182047fca169ba1f64e7ef7ea62c689c39d74"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        }
+       ],
+       "gold": 8617,
+       "damage_dealt": 33811,
+       "damage_taken": 161912,
+       "tower_damage": 1085,
+       "item_sequence": []
+      },
+      {
+       "name": "Kairi",
+       "hero": {
+        "name": "Aulus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F108.png"
+       },
+       "kills": 4,
+       "deaths": 3,
+       "assists": 7,
+       "kda": 3.67,
+       "items": [
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        },
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "3012",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3012.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df1596ac36ee153ac6f316720fbbc73d4cc8d16eaa3262161d850a01366cddc86"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "2208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3De492b3352082ecc8dfd7b1ac921e4feeadd52e3c6ef10311887005c7c955fa3f"
+        },
+        {
+         "id": "3004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D228f08519b5b49b21b2e2870517441b5448fc9fdbaea70bf336db117f2e25196"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        },
+        {
+         "id": "112",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F112.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        }
+       ],
+       "gold": 13776,
+       "damage_dealt": 68399,
+       "damage_taken": 154540,
+       "tower_damage": 4934,
+       "item_sequence": []
+      },
+      {
+       "name": "Killuaa",
+       "hero": {
+        "name": "Zhuxin",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F258%2F0614081359683.png"
+       },
+       "kills": 2,
+       "deaths": 2,
+       "assists": 10,
+       "kda": 6.0,
+       "items": [
+        {
+         "id": "3113",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3107.png"
+        },
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "3104",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3104.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Def825f5857f465cfc37e19f008e36f06d2c32dd22116dfab81578f0cafbe2cbf"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "321",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F321.png"
+        }
+       ],
+       "gold": 9264,
+       "damage_dealt": 40181,
+       "damage_taken": 46887,
+       "tower_damage": 2710,
+       "item_sequence": []
+      },
+      {
+       "name": "Kiboy",
+       "hero": {
+        "name": "Atlas",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F93.png"
+       },
+       "kills": 2,
+       "deaths": 4,
+       "assists": 9,
+       "kda": 2.75,
+       "items": [
+        {
+         "id": "2201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85cd88f2f2501625fe19bc0ead1b01a314324ae560489693d47aabf586b332d8"
+        },
+        {
+         "id": "3561",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3561.png"
+        },
+        {
+         "id": "3205",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3205.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080208Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D26b031884c6feb095064a9465bf88bfe5e75b0b37c1d95a4875f24730ed88b36"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        },
+        {
+         "id": "2205",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2205.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T090849Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dde6095ef845017b606f18bdbd32ccf42ed704970c32890f12809e38d9aa0a8ff"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "121",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F121.png"
+        }
+       ],
+       "gold": 8825,
+       "damage_dealt": 13066,
+       "damage_taken": 168106,
+       "tower_damage": 840,
+       "item_sequence": []
+      },
+      {
+       "name": "Kelra",
+       "hero": {
+        "name": "Kimmy",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F71.png"
+       },
+       "kills": 4,
+       "deaths": 2,
+       "assists": 8,
+       "kda": 6.0,
+       "items": [
+        {
+         "id": "2011",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2011.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D9290658600ddc4396830f2ae7b1f6eb083edb551a429772ea20d9eee542900af"
+        },
+        {
+         "id": "2014",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F248%2F1620330467641.png"
+        },
+        {
+         "id": "2108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T112705Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dc26158c9309738dbe98d85dba5bce681e7c36780deb63003635f8a5f56aaa772"
+        },
+        {
+         "id": "2101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D89ce355af73c8028e5fabff2c52be2b513386c0dc531a4add92d52af2588ae63"
+        },
+        {
+         "id": "3103",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3103.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T111331Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D847a5b97d96b18c1027cfe53ea9f99d756a27459d0dd01c16ae0f38aaa0995ac"
+        },
+        {
+         "id": "3108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dca7e938d4db4e60e0c29741df44303f7994cf159f6dab9ad850f5b8a273435ad"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "1231",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F1231.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        }
+       ],
+       "gold": 12932,
+       "damage_dealt": 76017,
+       "damage_taken": 39604,
+       "tower_damage": 11243,
+       "item_sequence": []
+      }
+     ]
+    }
+   ],
+   "highlights": [],
+   "screenshots": []
+  },
+  {
+   "number": 4,
+   "duration": "11:40",
+   "duration_estimate": null,
+   "duration_estimate_seconds": null,
+   "timeline_minutes": [],
+   "teams": [
+    {
+     "team": {
+      "name": "AE",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/ae-256.png"
+     },
+     "winner": true,
+     "kills": 14,
+     "stats": {},
+     "players": [
+      {
+       "name": "Nino",
+       "hero": {
+        "name": "Carmilla",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F27%2Fp%2F252%2F1317582665675.jpg"
+       },
+       "kills": 0,
+       "deaths": 1,
+       "assists": 9,
+       "kda": 9.0,
+       "items": [
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "321",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F321.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 6465,
+       "damage_dealt": 25614,
+       "damage_taken": 74469,
+       "tower_damage": 845,
+       "item_sequence": []
+      },
+      {
+       "name": "Yazukee",
+       "hero": {
+        "name": "Hirara",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F266%2F1810181178495.png"
+       },
+       "kills": 5,
+       "deaths": 2,
+       "assists": 2,
+       "kda": 3.5,
+       "items": [
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "3001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D068c89d114ad1e8032d3388b56c1fb4fc28aaf9321039d7722888fb6f7de26f2"
+        },
+        {
+         "id": "1001",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1001.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T095915Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D6750c15cf7304fd60672022634215312a424ef01caf574a666e39e6e222b4410"
+        },
+        {
+         "id": "3009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dee390b1d873bb1c00f9c41e194d62104ec8e0bb2a36e1520c0afb0a3f4c554a5"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "2107",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2107.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da5e109690ca28f7d0512e6257c7182047fca169ba1f64e7ef7ea62c689c39d74"
+        }
+       ],
+       "emblem": {
+        "id": "20005",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20005.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        },
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        }
+       ],
+       "gold": 9526,
+       "damage_dealt": 36512,
+       "damage_taken": 28451,
+       "tower_damage": 4049,
+       "item_sequence": []
+      },
+      {
+       "name": "Hijumee",
+       "hero": {
+        "name": "Valir",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F57.png"
+       },
+       "kills": 3,
+       "deaths": 0,
+       "assists": 7,
+       "kda": 10.0,
+       "items": [
+        {
+         "id": "2101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D89ce355af73c8028e5fabff2c52be2b513386c0dc531a4add92d52af2588ae63"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        },
+        {
+         "id": "3104",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3104.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Def825f5857f465cfc37e19f008e36f06d2c32dd22116dfab81578f0cafbe2cbf"
+        },
+        {
+         "id": "2107",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2107.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da5e109690ca28f7d0512e6257c7182047fca169ba1f64e7ef7ea62c689c39d74"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "611",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F611.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        },
+        {
+         "id": "131",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F131.png"
+        }
+       ],
+       "gold": 7916,
+       "damage_dealt": 46047,
+       "damage_taken": 17246,
+       "tower_damage": 1318,
+       "item_sequence": []
+      },
+      {
+       "name": "alekk",
+       "hero": {
+        "name": "Kalea",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F253%2F3015102929805.png"
+       },
+       "kills": 1,
+       "deaths": 0,
+       "assists": 5,
+       "kda": 6.0,
+       "items": [
+        {
+         "id": "3203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070630Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D1e73d6d589438eb98901566b16e9bc7aa5937772e33257c11c17d45e9f769424"
+        },
+        {
+         "id": "3521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3521.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070347Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Df13ed233d4f2a8b15c7e27cd01f007fbcd60ed55b081a67182db276aac3eccc9"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        },
+        {
+         "id": "3210",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3210.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dbd56bf58dc5398bba4d87c8ec1f7cd71314a8d841d7cd56e80505ae2fcb43ed1"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "311",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F311.png"
+        },
+        {
+         "id": "821",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F821.png"
+        },
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        }
+       ],
+       "gold": 7250,
+       "damage_dealt": 21281,
+       "damage_taken": 51035,
+       "tower_damage": 4787,
+       "item_sequence": []
+      },
+      {
+       "name": "Arfy",
+       "hero": {
+        "name": "Moskov",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F31.png"
+       },
+       "kills": 5,
+       "deaths": 0,
+       "assists": 3,
+       "kda": 8.0,
+       "items": [
+        {
+         "id": "2301",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2301.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db6902e946aa898cdb765c0ff10434e3762faf1bbc21b450bcc5b3bcfcbfc8459"
+        },
+        {
+         "id": "2008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Deeb96c0884394807a6e611faf2c9c38218468554e0158be79754137c405ecec1"
+        },
+        {
+         "id": "2009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D74434b26b07f93e365c7f9732bfead57d1a67277d7d66948b7312570836d35a6"
+        },
+        {
+         "id": "2004",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2004.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Db83c919cb9b35ea92eaf2cbde42978e0e3f19c010798b95659c0fb189e0ed735"
+        },
+        {
+         "id": "2011",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2011.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080527Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D9290658600ddc4396830f2ae7b1f6eb083edb551a429772ea20d9eee542900af"
+        },
+        {
+         "id": "2006",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2006.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D30987cf40c12d4da0c329dfe6840ec2a9bf4b2be0782b884c37d792392942564"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        },
+        {
+         "id": "132",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F132.png"
+        }
+       ],
+       "gold": 10204,
+       "damage_dealt": 50549,
+       "damage_taken": 22208,
+       "tower_damage": 18299,
+       "item_sequence": []
+      }
+     ]
+    },
+    {
+     "team": {
+      "name": "ONIC",
+      "full_name": null,
+      "logo": "https://wsrv.nl/?url=https://ik.imagekit.io/nloe8dhf7w/mplid/s14/teams/onic-b-256.png"
+     },
+     "winner": false,
+     "kills": 3,
+     "stats": {},
+     "players": [
+      {
+       "name": "Lutpi",
+       "hero": {
+        "name": "Uranus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F59.png"
+       },
+       "kills": 0,
+       "deaths": 5,
+       "assists": 2,
+       "kda": 0.4,
+       "items": [
+        {
+         "id": "1201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D714c8db805e392c574b90bdead19d98ff2c5cfe4f103f9f2a99d40b99945ba35"
+        },
+        {
+         "id": "2302",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2302.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dd1583ec120890aa1ca2e1fca77db7e3c92622a9d2c8ef1333a1d86b2ab14f128"
+        },
+        {
+         "id": "3204",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3204.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0a6874cfa17beb25500ebfb086d7576f896c02dcb6beacf7ffda824be9a88094"
+        },
+        {
+         "id": "3212",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F0617014872193.png"
+        }
+       ],
+       "emblem": {
+        "id": "20001",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20001.png"
+       },
+       "talents": [
+        {
+         "id": "731",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F731.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "521",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F521.png"
+        }
+       ],
+       "gold": 5771,
+       "damage_dealt": 25105,
+       "damage_taken": 122510,
+       "tower_damage": 397,
+       "item_sequence": []
+      },
+      {
+       "name": "Kairi",
+       "hero": {
+        "name": "Aulus",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F108.png"
+       },
+       "kills": 2,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 1.5,
+       "items": [
+        {
+         "id": "1205",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F1205.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T090325Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D17ddc5b071fbe130a029eb1becde8a1d743eb7bda3ed903cbe3d9f979dcbf952"
+        },
+        {
+         "id": "3432",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3432.png"
+        },
+        {
+         "id": "2201",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2201.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D85cd88f2f2501625fe19bc0ead1b01a314324ae560489693d47aabf586b332d8"
+        },
+        {
+         "id": "2013",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F248%2F1615180828774.png"
+        },
+        {
+         "id": "3208",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3208.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T073146Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D94dfc23acb6b0d13342717420c1cb6f446a64c602a8375891788be34f767b02c"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "531",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F531.png"
+        },
+        {
+         "id": "112",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F112.png"
+        },
+        {
+         "id": "122",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F122.png"
+        }
+       ],
+       "gold": 6425,
+       "damage_dealt": 24276,
+       "damage_taken": 45671,
+       "tower_damage": 0,
+       "item_sequence": []
+      },
+      {
+       "name": "Killuaa",
+       "hero": {
+        "name": "Kimmy",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F71.png"
+       },
+       "kills": 0,
+       "deaths": 2,
+       "assists": 3,
+       "kda": 1.5,
+       "items": [
+        {
+         "id": "2101",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2101.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T080209Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D89ce355af73c8028e5fabff2c52be2b513386c0dc531a4add92d52af2588ae63"
+        },
+        {
+         "id": "2108",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2108.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T112705Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dc26158c9309738dbe98d85dba5bce681e7c36780deb63003635f8a5f56aaa772"
+        },
+        {
+         "id": "2304",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2304.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D86184a4704ebde2461263de10cb2835c7e498ec84556220365acc957018b31bf"
+        },
+        {
+         "id": "3105",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3105.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D20b59b51218ddeac85e971b2f39dc58f405ec580661f1ecc9228b3ae77783c47"
+        }
+       ],
+       "emblem": {
+        "id": "20006",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20006.png"
+       },
+       "talents": [
+        {
+         "id": "1231",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F1231.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "621",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F621.png"
+        }
+       ],
+       "gold": 5513,
+       "damage_dealt": 23255,
+       "damage_taken": 28882,
+       "tower_damage": 0,
+       "item_sequence": []
+      },
+      {
+       "name": "Kiboy",
+       "hero": {
+        "name": "Atlas",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fhero_h%2F93.png"
+       },
+       "kills": 0,
+       "deaths": 3,
+       "assists": 2,
+       "kda": 0.67,
+       "items": [
+        {
+         "id": "2205",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2205.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T090849Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Dde6095ef845017b606f18bdbd32ccf42ed704970c32890f12809e38d9aa0a8ff"
+        },
+        {
+         "id": "3561",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fequip%2F3561.png"
+        },
+        {
+         "id": "2203",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2203.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T091843Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D0ab817efacc0ccdf74c567ea1d88d5688ffd733777bd95d163bf355e05018f42"
+        },
+        {
+         "id": "3207",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F3207.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T071132Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D149ca5dd84847a4a36f5005182d3166292799b30ab0ba3b3f012d8316a802c76"
+        }
+       ],
+       "emblem": {
+        "id": "20003",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20003.png"
+       },
+       "talents": [
+        {
+         "id": "331",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F331.png"
+        },
+        {
+         "id": "811",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F811.png"
+        },
+        {
+         "id": "121",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F121.png"
+        }
+       ],
+       "gold": 5025,
+       "damage_dealt": 7090,
+       "damage_taken": 88827,
+       "tower_damage": 0,
+       "item_sequence": []
+      },
+      {
+       "name": "Kelra",
+       "hero": {
+        "name": "Obsidia",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Fm%2F33%2Fp%2F2511%2F1010583049059.png"
+       },
+       "kills": 1,
+       "deaths": 2,
+       "assists": 2,
+       "kda": 1.5,
+       "items": [
+        {
+         "id": "2009",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2009.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D74434b26b07f93e365c7f9732bfead57d1a67277d7d66948b7312570836d35a6"
+        },
+        {
+         "id": "2008",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2008.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Deeb96c0884394807a6e611faf2c9c38218468554e0158be79754137c405ecec1"
+        },
+        {
+         "id": "2306",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2306.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T084417Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3Da73867facee2c618616625717800d3689419df6886591375be2525c8155abb8a"
+        },
+        {
+         "id": "2006",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.id-mpl.com%2Fmatch-detail%2Fequipment%2F2006.png%3FX-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DDO00UK9XG63MGT2KWV9H%252F20261118%252Fsgp1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261118T070309Z%26X-Amz-SignedHeaders%3Dhost%26X-Amz-Expires%3D21600%26X-Amz-Signature%3D30987cf40c12d4da0c329dfe6840ec2a9bf4b2be0782b884c37d792392942564"
+        }
+       ],
+       "emblem": {
+        "id": "20007",
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Femblem%2F20007.png"
+       },
+       "talents": [
+        {
+         "id": "132",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F132.png"
+        },
+        {
+         "id": "111",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F111.png"
+        },
+        {
+         "id": "721",
+         "image": "https://wsrv.nl/?url=https%3A%2F%2Fmlbb-image.scoregg.com%2Frune%2F721.png"
+        }
+       ],
+       "gold": 7187,
+       "damage_dealt": 27816,
+       "damage_taken": 36354,
+       "tower_damage": 1740,
+       "item_sequence": []
+      }
+     ]
+    }
+   ],
+   "highlights": [],
+   "screenshots": []
+  }
+ ]
+}

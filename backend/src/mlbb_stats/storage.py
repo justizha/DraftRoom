@@ -45,3 +45,33 @@ def rebuild_manifest() -> Path:
     path = FRONTEND_DATA_DIR / "manifest.json"
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return path
+
+def _match_dir(league: str) -> Path:
+    return RAW_DIR / "matches" / league
+
+
+def cached_match_ids(league: str) -> set[str]:
+    folder = _match_dir(league)
+    if not folder.exists():
+        return set()
+    return {p.name.removesuffix(".json.gz") for p in folder.glob("*.json.gz")}
+
+
+def save_match_raw(league: str, match_id: str, body: dict) -> Path:
+    folder = _match_dir(league)
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / f"{match_id}.json.gz"
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump(body, f, ensure_ascii=False)
+    return path
+
+
+def load_cached_matches(league: str) -> list[dict]:
+    folder = _match_dir(league)
+    if not folder.exists():
+        return []
+    bodies = []
+    for path in sorted(folder.glob("*.json.gz")):
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            bodies.append(json.load(f))
+    return bodies

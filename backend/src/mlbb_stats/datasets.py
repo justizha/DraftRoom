@@ -83,8 +83,8 @@ def _links_builder(kind: str) -> Callable[[list[dict]], dict[str, list[dict]]]:
 HERO_COUNTERS = Dataset(
     name="hero_counters",
     path="/api/heroes/{hero_id}/counters",
-    grid={},
-    defaults={},
+    grid={"days": ["7"], "rank": ["all", "mythic"]},
+    defaults={"days": "7", "rank": "all"},
     build=_links_builder("counter"),
     paginated=False,
     per_hero=True,
@@ -93,9 +93,19 @@ HERO_COUNTERS = Dataset(
 HERO_COMPAT = Dataset(
     name="hero_compat",
     path="/api/heroes/{hero_id}/compatibility",
-    grid={},
-    defaults={},
+    grid={"days": ["7"], "rank": ["all", "mythic"]},
+    defaults={"days": "7", "rank": "all"},
     build=_links_builder("compat"),
+    paginated=False,
+    per_hero=True,
+)
+
+HERO_TRENDS = Dataset(
+    name="hero_trends",
+    path="/api/heroes/{hero_id}/trends",
+    grid={"rank": ["all", "mythic"], "past-days": ["30"]},
+    defaults={"rank": "all", "past-days": "30"},
+    build=lambda pages: {"trends": [asdict(p) for p in parse_trends(pages)]},
     paginated=False,
     per_hero=True,
 )
@@ -110,15 +120,6 @@ HERO_RELATIONS = Dataset(
     per_hero=True,
 )
 
-HERO_TRENDS = Dataset(
-    name="hero_trends",
-    path="/api/heroes/{hero_id}/trends",
-    grid={},
-    defaults={},
-    build=lambda pages: {"trends": [asdict(p) for p in parse_trends(pages)]},
-    paginated=False,
-    per_hero=True,
-)
 
 DATASETS = {
     d.name: d

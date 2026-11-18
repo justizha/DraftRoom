@@ -91,28 +91,27 @@ def test_capture_only_dataset_saves_raw_but_no_output(make_client, data_dirs):
 
 def test_per_hero_dataset_fetches_each_hero_and_reports_skipped(make_client, data_dirs):
     _, out_dir = data_dirs
-    paths = []
+    paths, queries = [], []
 
     def handler(request):
         path = request.url.path
         paths.append(path)
         if path == "/api/heroes/rank":
             return good_handler(request)  # roster: heroes 88 and 45
+        queries.append(dict(request.url.params))
         if path == "/api/heroes/45/trends":
             return httpx.Response(404)
-        return httpx.Response(
-            200, json=make_trend(88, [("2026-11-11", 0.005, 0.6, 0.4)])
-        )
+        return httpx.Response(200, json=make_trend(88, [("2026-11-11", 0.005, 0.6, 0.4)]))
 
     ds = dataclasses.replace(HERO_TRENDS, delay=0)
     client, _ = make_client(handler)
 
-    run_one(client, ds, {})
+    run_one(client, ds, {"rank": "all", "past-days": "30"})
 
     assert "/api/heroes/88/trends" in paths
     assert "/api/heroes/45/trends" in paths
-    payload = json.loads(
-        (out_dir / "hero_trends" / "default.json").read_text(encoding="utf-8")
-    )
+    assert {"rank": "all", "past-days": "30"} in queries
+    payload = json.loads((out_dir / "hero_trends" / "all_30.json").read_text(encoding="utf-8"))
     assert payload["skipped"] == [45]
     assert len(payload["trends"]) == 1
+

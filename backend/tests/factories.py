@@ -94,3 +94,35 @@ def make_trend(hero_id, points, bigrank="101"):
             for d, pick, win, ban in points
         ],
     }}])
+
+def make_player(name, hero, kills=0, deaths=0, assists=0, kda=0.0, gold=10000,
+                items=("3001", "2302")):
+    return {
+        "name": name,
+        "hero": {"name": hero, "image": "https://example.test/h.png?X-Amz-Signature=abc"},
+        "kills": kills, "deaths": deaths, "assists": assists, "kda": kda,
+        "items": [{"id": i, "image": "https://example.test/i.png"} for i in items],
+        "emblem": {"id": "20007", "image": "https://example.test/e.png"},
+        "talents": [],
+        "gold": gold, "damage_dealt": 5000, "damage_taken": 4000, "tower_damage": 300,
+        "item_sequence": [],
+    }
+
+
+def make_game_team(name, winner, kills, players):
+    return {"team": make_team(name), "winner": winner, "kills": kills, "stats": {}, "players": players}
+
+
+def make_match_detail(match_id, games):
+    """games: list of (number, duration, [team dicts])"""
+    return {
+        "match_id": str(match_id),
+        "games": [
+            {
+                "number": n, "duration": d,
+                "duration_estimate": None, "duration_estimate_seconds": None,
+                "timeline_minutes": [], "teams": teams, "highlights": [], "screenshots": [],
+            }
+            for n, d, teams in games
+        ],
+    }

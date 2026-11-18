@@ -1,4 +1,6 @@
-from .models import Match, Seed, StandingRow
+import re
+
+from .models import Match, PlayerGame, Seed, StandingRow, TeamGame
 
 
 def _data(body: dict) -> dict:
@@ -77,3 +79,68 @@ def parse_standings(pages: list[dict]) -> list[StandingRow]:
                 game_losses=game_wl.get("lose", 0),
             ))
     return rows
+
+def hero_key(name: str | None) -> str | None:
+    """Normalise names so "Chang'e" and "change" both become "change"."""
+    if not name:
+        return None
+    return re.sub(r"[^a-z0-9]", "", name.lower()) or None
+
+
+def duration_seconds(text: str | None) -> int | None:
+    if not text:
+        return None
+    try:
+        parts = [int(p) for p in text.split(":")]
+    except ValueError:
+        return None
+    seconds = 0
+    for part in parts:
+        seconds = seconds * 60 + part
+    return seconds
+
+
+def parse_match_details(bodies: list[dict]) -> tuple[list[TeamGame], list[PlayerGame]]:
+    team_games: list[TeamGame] = []
+    player_games: list[PlayerGame] = []
+    for body in bodies:
+        match_id = str(body.get("match_id", ""))
+        for game in body.get("games") or []:
+            number = game.get("number")
+            duration = game.get("duration")
+            for team in game.get("teams") or []:
+                name = _team_name(team.get("team"))
+                won = bool(team.get("winner"))
+                team_games.append(TeamGame(
+                    match_id=match_id,
+                    game=number,
+                    team=name,
+                    won=won,
+                    kills=team.get("kills"),
+                    duration=duration,
+                    duration_seconds=duration_seconds(duration),
+                ))
+                for p in team.get("players") or []:
+                    hero = (p.get("hero") or {}).get("name")
+                    player_games.append(PlayerGame(
+                        match_id=match_id,
+                        game=number,
+                        team=name,
+                        won=won,
+                        player=p.get("name"),
+                        hero=hero,
+                        hero_key=hero_key(hero),
+                        kills=p.get("kills"),
+                        deaths=p.get("deaths"),
+                        assists=p.get("assists"),
+                        kda=p.get("kda"),
+                        gold=p.get("gold"),
+                        damage_dealt=p.get("damage_dealt"),
+                        damage_taken=p.get("damage_taken"),
+                        tower_damage=p.get("tower_damage"),
+                        item_ids=tuple(
+                            str(i["id"]) for i in p.get("items") or [] if i.get("id") is not None
+                        ),
+                        emblem_id=(p.get("emblem") or {}).get("id"),
+                    ))
+    return team_games, player_games

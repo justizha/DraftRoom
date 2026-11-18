@@ -1,8 +1,11 @@
 import argparse
 
+import httpx
+
 from .charts import meta_scatter
 from .client import ArenaClient
 from .datasets import DATASETS, HERO_RANK
+from .matches import MATCH_LEAGUES, sync_matches
 from .rank import parse_rank
 from .runner import run_all, run_one
 from .storage import rebuild_manifest
@@ -14,6 +17,7 @@ def cmd_export(args: argparse.Namespace) -> None:
     with ArenaClient() as client:
         run_one(client, ds, params)
     rebuild_manifest()
+
 
 def cmd_export_all(args: argparse.Namespace) -> None:
     if args.dataset:
@@ -34,6 +38,17 @@ def cmd_chart(args: argparse.Namespace) -> None:
     print(f"{len(heroes)} heroes -> {args.out}")
 
 
+def cmd_sync_matches(args: argparse.Namespace) -> None:
+    leagues = [args.league] if args.league else MATCH_LEAGUES
+    with ArenaClient() as client:
+        for league in leagues:
+            try:
+                sync_matches(client, league, delay=args.delay)
+            except (httpx.HTTPError, RuntimeError, ValueError) as e:
+                print(f"FAIL  esports_matches {league}: {e}")
+    rebuild_manifest()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="mlbb-stats")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -43,14 +58,17 @@ def main() -> None:
     for name, ds in DATASETS.items():
         p = per_dataset.add_parser(name)
         for key, values in ds.grid.items():
-            p.add_argument(f"--{key}", choices=values, default=ds.defaults[key])
+            p.add_argument(f"--{key}", dest=key, choices=values, default=ds.defaults[key])
         p.set_defaults(func=cmd_export)
 
-    export_all = sub.add_parser("export-all", help="fetch every combination (all datasets by default)")
+    export_all = sub.add_parser(
+        "export-all", help="fetch every combination (all datasets by default)"
+    )
     export_all.add_argument("--dataset", choices=list(DATASETS))
     export_all.add_argument("--delay", type=float, default=1.0)
     export_all.add_argument(
-        "--with-per-hero", action="store_true",
+        "--with-per-hero",
+        action="store_true",
         help="also run per-hero datasets (hundreds of requests)",
     )
     export_all.set_defaults(func=cmd_export_all)
@@ -62,5 +80,12 @@ def main() -> None:
     chart.add_argument("--out", default="hero_meta.html")
     chart.set_defaults(func=cmd_chart)
 
+    sync = sub.add_parser(
+        "sync-matches", help="fetch details of finished pro matches not stored yet"
+    )
+    sync.add_argument("--league", choices=MATCH_LEAGUES)
+    sync.add_argument("--delay", type=float, default=0.5)
+    sync.set_defaults(func=cmd_sync_matches)
+    
     args = parser.parse_args()
     args.func(args)

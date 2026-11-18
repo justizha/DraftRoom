@@ -78,4 +78,35 @@ class HeroTrendPoint:
     win: float
     ban: float
     rank_code: str
-    
+
+
+@dataclass(frozen=True, slots=True)
+class TeamGame:
+    match_id: str
+    game: int | None
+    team: str | None
+    won: bool
+    kills: int | None
+    duration: str | None
+    duration_seconds: int | None
+
+
+@dataclass(frozen=True, slots=True)
+class PlayerGame:
+    match_id: str
+    game: int | None
+    team: str | None
+    won: bool
+    player: str | None
+    hero: str | None
+    hero_key: str | None      # normalised name, for joining with the hero roster
+    kills: int | None
+    deaths: int | None
+    assists: int | None
+    kda: float | None
+    gold: int | None
+    damage_dealt: int | None
+    damage_taken: int | None
+    tower_damage: int | None
+    item_ids: tuple[str, ...]  # ids only: the image links are signed and expire
+    emblem_id: str | None
