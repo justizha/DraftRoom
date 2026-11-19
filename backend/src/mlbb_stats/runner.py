@@ -34,12 +34,15 @@ def fetch_pages(
 
     pages: list[dict] = []
     skipped: list[int] = []
-    for hero_id in hero_ids(client):
+    ids = hero_ids(client)
+    for i, hero_id in enumerate(ids, 1):
         try:
             pages.append(client.get(ds.path.format(hero_id=hero_id, **params), **query))
         except (httpx.HTTPError, RuntimeError, ValueError) as e:
             skipped.append(hero_id)
             print(f"  skip hero {hero_id}: {e}")
+        if i % 25 == 0 or i == len(ids):
+            print(f"  {ds.name}: {i}/{len(ids)} heroes")
         time.sleep(ds.delay)
     return pages, skipped
 
