@@ -1,10 +1,13 @@
 import argparse
+from contextlib import closing
 
 import httpx
 
 from .charts import meta_scatter
 from .client import ArenaClient
 from .datasets import DATASETS, HERO_RANK
+from .db import connect, summary, table_counts
+from .importer import import_raw
 from .matches import MATCH_LEAGUES, sync_matches
 from .rank import parse_rank
 from .runner import run_all, run_one
@@ -14,8 +17,8 @@ from .storage import rebuild_manifest
 def cmd_export(args: argparse.Namespace) -> None:
     ds = DATASETS[args.dataset]
     params = {k: getattr(args, k) for k in ds.grid}
-    with ArenaClient() as client:
-        run_one(client, ds, params)
+    with ArenaClient() as client, closing(connect()) as conn:
+        run_one(client, ds, params, conn=conn)
     rebuild_manifest()
 
 
@@ -24,9 +27,9 @@ def cmd_export_all(args: argparse.Namespace) -> None:
         names = [args.dataset]
     else:
         names = [n for n, d in DATASETS.items() if args.with_per_hero or not d.per_hero]
-    with ArenaClient() as client:
+    with ArenaClient() as client, closing(connect()) as conn:
         for name in names:
-            run_all(client, DATASETS[name], delay=args.delay)
+            run_all(client, DATASETS[name], delay=args.delay, conn=conn)
 
 
 def cmd_chart(args: argparse.Namespace) -> None:
@@ -40,13 +43,31 @@ def cmd_chart(args: argparse.Namespace) -> None:
 
 def cmd_sync_matches(args: argparse.Namespace) -> None:
     leagues = [args.league] if args.league else MATCH_LEAGUES
-    with ArenaClient() as client:
+    with ArenaClient() as client, closing(connect()) as conn:
         for league in leagues:
             try:
-                sync_matches(client, league, delay=args.delay)
+                sync_matches(client, league, delay=args.delay, conn=conn)
             except (httpx.HTTPError, RuntimeError, ValueError) as e:
                 print(f"FAIL  esports_matches {league}: {e}")
     rebuild_manifest()
+
+
+def cmd_import_raw(args: argparse.Namespace) -> None:
+    with closing(connect()) as conn:
+        imported, existing, skipped = import_raw(conn)
+    print(f"{imported} imported, {existing} already in the database, {skipped} skipped")
+
+
+def cmd_db_info(args: argparse.Namespace) -> None:
+    with closing(connect()) as conn:
+        for row in summary(conn):
+            print(
+                f"{row['dataset']:<20} {row['snapshots']:>4} snapshots  "
+                f"{row['first']} -> {row['last']}"
+            )
+        print()
+        for name, count in table_counts(conn).items():
+            print(f"{name:<34} {count:>8} rows")
 
 
 def main() -> None:
@@ -86,6 +107,12 @@ def main() -> None:
     sync.add_argument("--league", choices=MATCH_LEAGUES)
     sync.add_argument("--delay", type=float, default=0.5)
     sync.set_defaults(func=cmd_sync_matches)
-    
+
+    import_cmd = sub.add_parser("import-raw", help="load saved raw snapshots into the database")
+    import_cmd.set_defaults(func=cmd_import_raw)
+
+    info = sub.add_parser("db-info", help="show what the database holds")
+    info.set_defaults(func=cmd_db_info)
+
     args = parser.parse_args()
     args.func(args)

@@ -1,10 +1,12 @@
 import itertools
+import sqlite3
 import time
 
 import httpx
 
 from .client import ArenaClient
 from .datasets import HERO_RANK, Dataset
+from .db import store_snapshot
 from .rank import parse_rank
 from .storage import rebuild_manifest, save_raw, utc_now, write_dataset
 
@@ -42,32 +44,42 @@ def fetch_pages(
     return pages, skipped
 
 
-def run_one(client: ArenaClient, ds: Dataset, params: dict[str, str]) -> None:
+def run_one(
+    client: ArenaClient,
+    ds: Dataset,
+    params: dict[str, str],
+    conn: sqlite3.Connection | None = None,
+) -> None:
     label = label_for(ds, params)
     pages, skipped = fetch_pages(client, ds, params)
-    save_raw(f"{ds.name}_{label}", {"params": params, "skipped": skipped, "pages": pages})
+    raw_path = save_raw(f"{ds.name}_{label}", {"params": params, "skipped": skipped, "pages": pages})
     if ds.capture_only:
         print(f"ok    {ds.name} {params} -> raw captured")
         return
     parts = ds.build(pages)
-    payload = {
-        "fetched_at": utc_now().isoformat(),
-        "params": params,
-        "skipped": skipped,
-        **parts,
-    }
+    fetched_at = utc_now().isoformat()
+    payload = {"fetched_at": fetched_at, "params": params, "skipped": skipped, **parts}
     write_dataset(ds.name, label, payload)
+    if conn is not None:
+        store_snapshot(
+            conn, ds.name, label, params, fetched_at, parts, skipped, source=raw_path.name
+        )
     counts = ", ".join(f"{len(v)} {k}" for k, v in parts.items())
     note = f" ({len(skipped)} heroes skipped)" if skipped else ""
     print(f"ok    {ds.name} {params} -> {counts}{note}")
 
 
-def run_all(client: ArenaClient, ds: Dataset, delay: float = 1.0) -> list[dict]:
+def run_all(
+    client: ArenaClient,
+    ds: Dataset,
+    delay: float = 1.0,
+    conn: sqlite3.Connection | None = None,
+) -> list[dict]:
     ok, failed = 0, []
     for values in itertools.product(*ds.grid.values()):
         params = dict(zip(ds.grid, values))
         try:
-            run_one(client, ds, params)
+            run_one(client, ds, params, conn=conn)
             ok += 1
         except (httpx.HTTPError, RuntimeError, KeyError, ValueError) as e:
             failed.append(params)

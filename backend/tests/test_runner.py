@@ -115,3 +115,13 @@ def test_per_hero_dataset_fetches_each_hero_and_reports_skipped(make_client, dat
     assert payload["skipped"] == [45]
     assert len(payload["trends"]) == 1
 
+def test_run_one_also_stores_a_snapshot_in_the_database(make_client, data_dirs, conn):
+    client, _ = make_client(good_handler)
+
+    run_one(client, HERO_RANK, {"days": "7", "rank": "mythic"}, conn=conn)
+
+    snapshot = conn.execute("SELECT * FROM snapshots").fetchone()
+    assert (snapshot["dataset"], snapshot["label"]) == ("hero_rank", "7_mythic")
+    assert snapshot["source"].startswith("hero_rank_7_mythic_")
+    assert conn.execute("SELECT COUNT(*) FROM hero_rank__heroes").fetchone()[0] == 2
+    assert conn.execute("SELECT COUNT(*) FROM hero_rank__synergy").fetchone()[0] == 3

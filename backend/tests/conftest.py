@@ -76,3 +76,11 @@ def load_sample():
         return json.loads(path.read_text(encoding="utf-8"))
 
     return _load
+
+@pytest.fixture
+def conn():
+    from mlbb_stats.db import connect
+
+    connection = connect(":memory:")
+    yield connection
+    connection.close(   )

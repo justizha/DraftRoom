@@ -8,3 +8,4 @@ BACKEND_ROOT = Path(__file__).resolve().parents[2]
 REPO_ROOT = BACKEND_ROOT.parent
 RAW_DIR = BACKEND_ROOT / "data" / "raw"
 FRONTEND_DATA_DIR = REPO_ROOT / "frontend" / "public" / "data"
+DB_PATH = BACKEND_ROOT / "data" / "mlbb.db"

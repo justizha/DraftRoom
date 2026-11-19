@@ -1,0 +1,201 @@
+import json
+import re
+import sqlite3
+from collections.abc import Sequence
+from pathlib import Path
+
+from .config import DB_PATH
+
+SCHEMA_VERSION = 1
+_IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
+
+
+def _ident(name: str) -> str:
+    """Quote an SQL identifier, refusing anything that isn't a plain name."""
+    if not _IDENT.fullmatch(name):
+        raise ValueError(f"unsafe SQL identifier: {name!r}")
+    return f'"{name}"'
+
+
+def connect(path: Path | str | None = None) -> sqlite3.Connection:
+    target = path if path is not None else DB_PATH
+    if isinstance(target, Path):
+        target.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(target)
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA foreign_keys = ON")
+    if isinstance(target, Path):
+        conn.execute("PRAGMA journal_mode = WAL")
+    _init_schema(conn)
+    return conn
+
+
+def _init_schema(conn: sqlite3.Connection) -> None:
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS snapshots (
+            id INTEGER PRIMARY KEY,
+            dataset TEXT NOT NULL,
+            label TEXT NOT NULL,
+            params TEXT NOT NULL,
+            fetched_at TEXT NOT NULL,
+            skipped TEXT NOT NULL DEFAULT '[]',
+            source TEXT UNIQUE
+        )
+        """
+    )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS snapshots_lookup ON snapshots(dataset, label, fetched_at)"
+    )
+    conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
+    conn.commit()
+
+
+def _adapt(value):
+    if isinstance(value, bool):
+        return int(value)
+    if isinstance(value, (list, tuple, dict)):
+        return json.dumps(value, ensure_ascii=False)
+    return value
+
+
+def _column_types(rows: list[dict]) -> dict[str, str]:
+    kinds_by_column: dict[str, set[type]] = {}
+    for row in rows:
+        for key, value in row.items():
+            kinds = kinds_by_column.setdefault(key, set())
+            if value is not None:
+                kinds.add(type(value))
+    columns: dict[str, str] = {}
+    for key, kinds in kinds_by_column.items():
+        _ident(key)  # validates the name
+        if key == "snapshot_id":
+            raise ValueError("'snapshot_id' is a reserved column name")
+        if kinds and kinds <= {bool, int}:
+            columns[key] = "INTEGER"
+        elif kinds and kinds <= {bool, int, float}:
+            columns[key] = "REAL"
+        else:
+            columns[key] = "TEXT"
+    return columns
+
+
+def _table_exists(conn: sqlite3.Connection, table: str) -> bool:
+    row = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?", (table,)
+    ).fetchone()
+    return row is not None
+
+
+def _ensure_table(
+    conn: sqlite3.Connection, table: str, columns: dict[str, str], snapshot: bool
+) -> None:
+    name = _ident(table)
+    body = ", ".join(f"{_ident(c)} {t}" for c, t in columns.items())
+    if snapshot:
+        body = (
+            "snapshot_id INTEGER NOT NULL REFERENCES snapshots(id) ON DELETE CASCADE, "
+            + body
+        )
+    conn.execute(f"CREATE TABLE IF NOT EXISTS {name} ({body})")
+    existing = {row[1] for row in conn.execute(f"PRAGMA table_info({name})")}
+    for column, sql_type in columns.items():
+        if column not in existing:
+            conn.execute(f"ALTER TABLE {name} ADD COLUMN {_ident(column)} {sql_type}")
+    if snapshot:
+        conn.execute(
+            f"CREATE INDEX IF NOT EXISTS {_ident(table + '__snapshot')} "
+            f"ON {name}(snapshot_id)"
+        )
+
+
+def _write_rows(
+    conn: sqlite3.Connection, table: str, rows: list[dict], snapshot_id: int | None = None
+) -> None:
+    columns = _column_types(rows)
+    _ensure_table(conn, table, columns, snapshot=snapshot_id is not None)
+    names = list(columns)
+    column_sql = ", ".join(_ident(n) for n in names)
+    marks = ", ".join("?" for _ in names)
+    if snapshot_id is not None:
+        column_sql = "snapshot_id, " + column_sql
+        marks = "?, " + marks
+    sql = f"INSERT INTO {_ident(table)} ({column_sql}) VALUES ({marks})"
+    data = []
+    for row in rows:
+        values = [_adapt(row.get(n)) for n in names]
+        data.append(([snapshot_id] if snapshot_id is not None else []) + values)
+    conn.executemany(sql, data)
+
+
+def store_snapshot(
+    conn: sqlite3.Connection,
+    dataset: str,
+    label: str,
+    params: dict,
+    fetched_at: str,
+    parts: dict[str, list[dict]],
+    skipped: Sequence = (),
+    source: str | None = None,
+) -> int | None:
+    """Store one run. Returns the snapshot id, or None if `source` was already stored."""
+    with conn:  # one transaction: all or nothing
+        try:
+            cur = conn.execute(
+                "INSERT INTO snapshots (dataset, label, params, fetched_at, skipped, source) "
+                "VALUES (?, ?, ?, ?, ?, ?)",
+                (
+                    dataset,
+                    label,
+                    json.dumps(params, sort_keys=True),
+                    fetched_at,
+                    json.dumps(list(skipped)),
+                    source,
+                ),
+            )
+        except sqlite3.IntegrityError:
+            return None
+        snapshot_id = cur.lastrowid
+        for section, rows in parts.items():
+            if rows:
+                _write_rows(conn, f"{dataset}__{section}", rows, snapshot_id)
+    return snapshot_id
+
+
+def replace_rows(conn: sqlite3.Connection, table: str, rows: list[dict], **scope) -> None:
+    """Replace every row of `table` that matches `scope` (e.g. league="id") with `rows`."""
+    if not scope:
+        raise ValueError("replace_rows needs a scope, e.g. league='id'")
+    full = [{**row, **scope} for row in rows]
+    with conn:
+        if full:
+            _ensure_table(conn, table, _column_types(full), snapshot=False)
+        elif not _table_exists(conn, table):
+            return
+        where = " AND ".join(f"{_ident(k)} = ?" for k in scope)
+        conn.execute(
+            f"DELETE FROM {_ident(table)} WHERE {where}",
+            [_adapt(v) for v in scope.values()],
+        )
+        if full:
+            _write_rows(conn, table, full)
+
+
+def summary(conn: sqlite3.Connection) -> list[sqlite3.Row]:
+    return conn.execute(
+        """
+        SELECT dataset, COUNT(*) AS snapshots, MIN(fetched_at) AS first, MAX(fetched_at) AS last
+        FROM snapshots GROUP BY dataset ORDER BY dataset
+        """
+    ).fetchall()
+
+
+def table_counts(conn: sqlite3.Connection) -> dict[str, int]:
+    names = [
+        r[0]
+        for r in conn.execute(
+            "SELECT name FROM sqlite_master "
+            "WHERE type = 'table' AND name NOT LIKE 'sqlite_%' ORDER BY name"
+        )
+    ]
+    return {n: conn.execute(f"SELECT COUNT(*) FROM {_ident(n)}").fetchone()[0] for n in names}

@@ -137,3 +137,14 @@ def test_sync_reports_failed_match_and_retries_next_run(make_client, data_dirs):
     payload = json.loads(path.read_text(encoding="utf-8"))
     assert payload["skipped"] == []
     assert {t["match_id"] for t in payload["team_games"]} == {"1", "3"}
+
+def test_sync_replaces_database_rows_instead_of_duplicating(make_client, data_dirs, conn):
+    client, _ = make_client(league_handler([]))
+
+    sync_matches(client, "id", delay=0, conn=conn)
+    sync_matches(client, "id", delay=0, conn=conn)
+
+    teams = conn.execute("SELECT COUNT(*) FROM esports_team_games WHERE league = 'id'")
+    players = conn.execute("SELECT COUNT(*) FROM esports_player_games WHERE league = 'id'")
+    assert teams.fetchone()[0] == 4
+    assert players.fetchone()[0] == 4
