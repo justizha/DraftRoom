@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .config import DB_PATH
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 _IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
 
 
@@ -17,13 +17,20 @@ def _ident(name: str) -> str:
     return f'"{name}"'
 
 
-def connect(path: Path | str | None = None) -> sqlite3.Connection:
+def quote_ident(name: str) -> str:
+    return _ident(name)
+
+
+def connect(path: Path | str | None = None, *, shared: bool = False) -> sqlite3.Connection:
+    """shared=True lets a connection be used from another thread (the API needs this;
+    each request still gets its own connection)."""
     target = path if path is not None else DB_PATH
     if isinstance(target, Path):
         target.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(target)
+    conn = sqlite3.connect(target, check_same_thread=not shared)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
+    conn.execute("PRAGMA busy_timeout = 5000")
     if isinstance(target, Path):
         conn.execute("PRAGMA journal_mode = WAL")
     _init_schema(conn)
@@ -47,7 +54,21 @@ def _init_schema(conn: sqlite3.Connection) -> None:
     conn.execute(
         "CREATE INDEX IF NOT EXISTS snapshots_lookup ON snapshots(dataset, label, fetched_at)"
     )
-    conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS drafts (
+            id INTEGER PRIMARY KEY,
+            name TEXT NOT NULL,
+            data TEXT NOT NULL DEFAULT '{}',
+            created_at TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        )
+        """
+    )
+    # Only write the header when the version is behind: a read-only request
+    # must not take the write lock.
+    if conn.execute("PRAGMA user_version").fetchone()[0] < SCHEMA_VERSION:
+        conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
     conn.commit()
 
 
@@ -80,7 +101,7 @@ def _column_types(rows: list[dict]) -> dict[str, str]:
     return columns
 
 
-def _table_exists(conn: sqlite3.Connection, table: str) -> bool:
+def table_exists(conn: sqlite3.Connection, table: str) -> bool:
     row = conn.execute(
         "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?", (table,)
     ).fetchone()
@@ -170,7 +191,7 @@ def replace_rows(conn: sqlite3.Connection, table: str, rows: list[dict], **scope
     with conn:
         if full:
             _ensure_table(conn, table, _column_types(full), snapshot=False)
-        elif not _table_exists(conn, table):
+        elif not table_exists(conn, table):
             return
         where = " AND ".join(f"{_ident(k)} = ?" for k in scope)
         conn.execute(
@@ -199,3 +220,14 @@ def table_counts(conn: sqlite3.Connection) -> dict[str, int]:
         )
     ]
     return {n: conn.execute(f"SELECT COUNT(*) FROM {_ident(n)}").fetchone()[0] for n in names}
+
+
+def backup_db(conn: sqlite3.Connection, dest: Path) -> Path:
+    """Consistent copy of the whole database, safe to run while it's in use."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    target = sqlite3.connect(dest)
+    try:
+        conn.backup(target)
+    finally:
+        target.close()
+    return dest

@@ -5,14 +5,15 @@ import httpx
 
 from .charts import meta_scatter
 from .client import ArenaClient
+from .config import BACKUP_DIR
 from .daily import AlreadyRunning, lock, run_daily
 from .datasets import DATASETS, HERO_RANK
-from .db import connect, summary, table_counts
+from .db import backup_db, connect, summary, table_counts
 from .importer import import_raw
 from .matches import MATCH_LEAGUES, sync_matches
 from .rank import parse_rank
 from .runner import run_all, run_one
-from .storage import rebuild_manifest
+from .storage import rebuild_manifest, utc_now
 
 
 def cmd_export(args: argparse.Namespace) -> None:
@@ -88,6 +89,23 @@ def cmd_daily(args: argparse.Namespace) -> None:
     print("daily run finished, no problems")
 
 
+def cmd_backup(args: argparse.Namespace) -> None:
+    keep = max(args.keep, 1)
+    with closing(connect()) as conn:
+        dest = backup_db(conn, BACKUP_DIR / f"mlbb_{utc_now():%Y%m%dT%H%M%SZ}.db")
+    for old in sorted(BACKUP_DIR.glob("mlbb_*.db"))[:-keep]:
+        old.unlink()
+    print(f"backup written to {dest} ({keep} most recent kept)")
+
+
+def cmd_serve(args: argparse.Namespace) -> None:
+    import uvicorn
+
+    from .api import create_app
+
+    uvicorn.run(create_app(), host=args.host, port=args.port)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="mlbb-stats")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -140,6 +158,15 @@ def main() -> None:
         help="also run the per-hero datasets (slow, meant for a weekly run)",
     )
     daily_cmd.set_defaults(func=cmd_daily)
+
+    backup = sub.add_parser("backup", help="copy the database to data/backups/")
+    backup.add_argument("--keep", type=int, default=10, help="how many backups to keep")
+    backup.set_defaults(func=cmd_backup)
+
+    serve = sub.add_parser("serve", help="run the local API for the frontend")
+    serve.add_argument("--host", default="127.0.0.1")
+    serve.add_argument("--port", type=int, default=8000)
+    serve.set_defaults(func=cmd_serve)
 
     args = parser.parse_args()
     args.func(args)

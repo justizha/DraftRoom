@@ -1,8 +1,9 @@
 import json
+import sqlite3
 
 import pytest
 
-from mlbb_stats.db import replace_rows, store_snapshot, summary, table_counts
+from mlbb_stats.db import backup_db, replace_rows, store_snapshot, summary, table_counts
 
 
 def snap(conn, parts, source=None, label="7_mythic", dataset="hero_rank"):
@@ -100,3 +101,12 @@ def test_summary_and_table_counts(conn):
     (row,) = summary(conn)
     assert (row["dataset"], row["snapshots"]) == ("hero_rank", 1)
     assert table_counts(conn)["hero_rank__heroes"] == 2
+
+def test_backup_copies_the_database(conn, tmp_path):
+    snap(conn, {"heroes": [{"id": 1}]})
+    dest = backup_db(conn, tmp_path / "backups" / "copy.db")
+    copy = sqlite3.connect(dest)
+    try:
+        assert copy.execute("SELECT COUNT(*) FROM hero_rank__heroes").fetchone()[0] == 1
+    finally:
+        copy.close()

@@ -8,9 +8,11 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi>=0.165.0",
     "httpx>=0.28.1",
     "pandas>=3.1.1",
     "plotly>=7.1.0",
+    "uvicorn>=0.54.0",
 ]
 
 [project.scripts]
@@ -26,5 +28,6 @@ addopts = "-q"
 
 [dependency-groups]
 dev = [
+    "httpx2>=2.16.2",
     "pytest>=9.2.0",
 ]
