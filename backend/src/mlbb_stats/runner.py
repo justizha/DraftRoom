@@ -8,7 +8,15 @@ from .client import ArenaClient
 from .datasets import HERO_RANK, Dataset
 from .db import store_snapshot
 from .rank import parse_rank
-from .storage import rebuild_manifest, save_raw, utc_now, write_dataset
+from .storage import (
+    clear_partial,
+    load_partial,
+    rebuild_manifest,
+    save_partial,
+    save_raw,
+    utc_now,
+    write_dataset,
+)
 
 
 def label_for(ds: Dataset, params: dict[str, str]) -> str:
@@ -32,19 +40,29 @@ def fetch_pages(
         pages = client.paginate(path, **query) if ds.paginated else [client.get(path, **query)]
         return pages, []
 
-    pages: list[dict] = []
-    skipped: list[int] = []
+    label = label_for(ds, params)
+    done = load_partial(ds.name, label)
+    if done:
+        print(f"  resuming {ds.name} {params}: {len(done)} heroes already fetched")
     ids = hero_ids(client)
+    pages_by_id: dict[int, dict] = {}
+    skipped: list[int] = []
     for i, hero_id in enumerate(ids, 1):
+        if hero_id in done:
+            pages_by_id[hero_id] = done[hero_id]
+            continue
         try:
-            pages.append(client.get(ds.path.format(hero_id=hero_id, **params), **query))
+            body = client.get(ds.path.format(hero_id=hero_id, **params), **query)
         except (httpx.HTTPError, RuntimeError, ValueError) as e:
             skipped.append(hero_id)
             print(f"  skip hero {hero_id}: {e}")
+        else:
+            pages_by_id[hero_id] = body
+            save_partial(ds.name, label, hero_id, body)
         if i % 25 == 0 or i == len(ids):
             print(f"  {ds.name}: {i}/{len(ids)} heroes")
         time.sleep(ds.delay)
-    return pages, skipped
+    return [pages_by_id[h] for h in sorted(pages_by_id)], skipped
 
 
 def run_one(
@@ -55,7 +73,11 @@ def run_one(
 ) -> None:
     label = label_for(ds, params)
     pages, skipped = fetch_pages(client, ds, params)
-    raw_path = save_raw(f"{ds.name}_{label}", {"params": params, "skipped": skipped, "pages": pages})
+    raw_path = save_raw(
+        f"{ds.name}_{label}", {"params": params, "skipped": skipped, "pages": pages}
+    )
+    if ds.per_hero and not skipped:
+        clear_partial(ds.name, label)  # the raw snapshot now holds everything
     if ds.capture_only:
         print(f"ok    {ds.name} {params} -> raw captured")
         return

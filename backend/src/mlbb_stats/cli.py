@@ -5,6 +5,7 @@ import httpx
 
 from .charts import meta_scatter
 from .client import ArenaClient
+from .daily import AlreadyRunning, lock, run_daily
 from .datasets import DATASETS, HERO_RANK
 from .db import connect, summary, table_counts
 from .importer import import_raw
@@ -70,6 +71,23 @@ def cmd_db_info(args: argparse.Namespace) -> None:
             print(f"{name:<34} {count:>8} rows")
 
 
+def cmd_daily(args: argparse.Namespace) -> None:
+    try:
+        with lock(), ArenaClient() as client, closing(connect()) as conn:
+            failures = run_daily(
+                client, conn, delay=args.delay, per_hero=args.with_per_hero
+            )
+    except AlreadyRunning as e:
+        print(f"SKIP  {e}")
+        raise SystemExit(2) from None
+    if failures:
+        print(f"\n{len(failures)} problems:")
+        for item in failures:
+            print(f"  {item}")
+        raise SystemExit(1)
+    print("daily run finished, no problems")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="mlbb-stats")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -113,6 +131,15 @@ def main() -> None:
 
     info = sub.add_parser("db-info", help="show what the database holds")
     info.set_defaults(func=cmd_db_info)
+
+    daily_cmd = sub.add_parser("daily", help="run every fetch once (meant for the scheduler)")
+    daily_cmd.add_argument("--delay", type=float, default=1.0)
+    daily_cmd.add_argument(
+        "--with-per-hero",
+        action="store_true",
+        help="also run the per-hero datasets (slow, meant for a weekly run)",
+    )
+    daily_cmd.set_defaults(func=cmd_daily)
 
     args = parser.parse_args()
     args.func(args)

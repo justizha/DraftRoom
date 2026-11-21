@@ -1,5 +1,7 @@
 import gzip
 import json
+import shutil
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -75,3 +77,40 @@ def load_cached_matches(league: str) -> list[dict]:
         with gzip.open(path, "rt", encoding="utf-8") as f:
             bodies.append(json.load(f))
     return bodies
+
+PARTIAL_MAX_AGE_HOURS = 24
+
+
+def _partial_dir(dataset: str, label: str) -> Path:
+    return RAW_DIR / "_partial" / dataset / label
+
+
+def save_partial(dataset: str, label: str, hero_id: int, body: dict) -> None:
+    folder = _partial_dir(dataset, label)
+    folder.mkdir(parents=True, exist_ok=True)
+    with gzip.open(folder / f"{hero_id}.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(body, f, ensure_ascii=False)
+
+
+def load_partial(
+    dataset: str, label: str, max_age_hours: float = PARTIAL_MAX_AGE_HOURS
+) -> dict[int, dict]:
+    folder = _partial_dir(dataset, label)
+    if not folder.exists():
+        return {}
+    cutoff = time.time() - max_age_hours * 3600
+    found: dict[int, dict] = {}
+    for path in folder.glob("*.json.gz"):
+        if path.stat().st_mtime < cutoff:
+            path.unlink()  # stale: left over from an older run
+            continue
+        try:
+            with gzip.open(path, "rt", encoding="utf-8") as f:
+                found[int(path.name.removesuffix(".json.gz"))] = json.load(f)
+        except (OSError, EOFError, ValueError):
+            path.unlink(missing_ok=True)  # half-written file from a crash
+    return found
+
+
+def clear_partial(dataset: str, label: str) -> None:
+    shutil.rmtree(_partial_dir(dataset, label), ignore_errors=True)
