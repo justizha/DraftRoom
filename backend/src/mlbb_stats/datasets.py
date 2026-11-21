@@ -2,10 +2,18 @@ from collections.abc import Callable
 from dataclasses import asdict, dataclass
 
 from .esports import parse_playoffs, parse_schedule, parse_standings
-from .heroes import parse_links, parse_relations, parse_trends
+from .heroes import (
+    parse_hero_list,
+    parse_links,
+    parse_positions,
+    parse_relations,
+    parse_trends,
+)
 from .rank import parse_rank, parse_synergy
 
 LEAGUES = ["id", "ph", "my", "kh"]
+ROLES = ["tank", "fighter", "assassin", "mage", "marksman", "support"]
+LANES = ["exp", "mid", "roam", "jungle", "gold"]
 
 
 @dataclass(frozen=True)
@@ -21,10 +29,6 @@ class Dataset:
     delay: float = 0.5                # seconds between per-hero requests
 
 
-def _nothing(pages: list[dict]) -> dict[str, list[dict]]:
-    return {}
-
-
 HERO_RANK = Dataset(
     name="hero_rank",
     path="/api/heroes/rank",
@@ -37,6 +41,36 @@ HERO_RANK = Dataset(
         "heroes": [asdict(h) for h in parse_rank(pages)],
         "synergy": [asdict(e) for e in parse_synergy(pages)],
     },
+)
+
+# The hero list: names, icons, and every hero's relations, in two requests.
+HEROES = Dataset(
+    name="heroes",
+    path="/api/heroes",
+    grid={},
+    defaults={},
+    build=lambda pages: {
+        "heroes": [asdict(h) for h in parse_hero_list(pages)],
+        "relations": [asdict(r) for r in parse_relations(pages)],
+    },
+)
+
+# A hero's roles and lanes are the filters it appears under; the snapshot label
+# (the role or lane name) says which filter a member list belongs to.
+HERO_ROLES = Dataset(
+    name="hero_roles",
+    path="/api/heroes/positions",
+    grid={"role": ROLES},
+    defaults={"role": "tank"},
+    build=lambda pages: {"members": [asdict(p) for p in parse_positions(pages)]},
+)
+
+HERO_LANES = Dataset(
+    name="hero_lanes",
+    path="/api/heroes/positions",
+    grid={"lane": LANES},
+    defaults={"lane": "exp"},
+    build=lambda pages: {"members": [asdict(p) for p in parse_positions(pages)]},
 )
 
 
@@ -110,27 +144,18 @@ HERO_TRENDS = Dataset(
     per_hero=True,
 )
 
-HERO_RELATIONS = Dataset(
-    name="hero_relations",
-    path="/api/heroes/{hero_id}/relations",
-    grid={},
-    defaults={},
-    build=lambda pages: {"relations": [asdict(r) for r in parse_relations(pages)]},
-    paginated=False,
-    per_hero=True,
-)
-
-
 DATASETS = {
     d.name: d
     for d in [
         HERO_RANK,
+        HEROES,
+        HERO_ROLES,
+        HERO_LANES,
         PLAYOFFS,
         ESPORTS_STANDINGS,
         ESPORTS_SCHEDULE,
         HERO_COUNTERS,
         HERO_COMPAT,
-        HERO_RELATIONS,
         HERO_TRENDS,
     ]
 }

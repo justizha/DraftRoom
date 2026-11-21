@@ -110,3 +110,18 @@ class PlayerGame:
     tower_damage: int | None
     item_ids: tuple[str, ...]  # ids only: the image links are signed and expire
     emblem_id: str | None
+
+@dataclass(frozen=True, slots=True)
+class Hero:
+    id: int
+    name: str
+    head: str | None
+    smallmap: str | None
+
+
+@dataclass(frozen=True, slots=True)
+class HeroPosition:
+    hero_id: int
+    name: str | None
+    sortid: tuple    # raw codes from the API; their meaning isn't documented
+    roadsort: tuple

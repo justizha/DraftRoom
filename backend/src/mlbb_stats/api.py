@@ -15,11 +15,15 @@ from .datasets import (
     ESPORTS_STANDINGS,
     HERO_COMPAT,
     HERO_COUNTERS,
+    HERO_LANES,
     HERO_RANK,
-    HERO_RELATIONS,
+    HERO_ROLES,
     HERO_TRENDS,
+    HEROES,
+    LANES,
     LEAGUES,
     PLAYOFFS,
+    ROLES,
     Dataset,
 )
 from .db import connect
@@ -91,6 +95,20 @@ def _hero_links(conn: sqlite3.Connection, ds: Dataset, hero_id: int, days: str, 
     links = queries.rows(conn, f"{ds.name}__links", snapshot["id"], hero_id=hero_id)
     return {**_meta(snapshot), "links": links}
 
+def _memberships(
+    conn: sqlite3.Connection, ds: Dataset, key: str, values: list[str]
+) -> tuple[dict[int, list[str]], list[str]]:
+    """hero id -> the roles (or lanes) it appears under, plus the filters with no data yet."""
+    found: dict[int, list[str]] = {}
+    missing: list[str] = []
+    for value in values:
+        snapshot = queries.latest_snapshot(conn, ds.name, label_for(ds, {key: value}))
+        if snapshot is None:
+            missing.append(value)
+            continue
+        for row in queries.rows(conn, f"{ds.name}__members", snapshot["id"]):
+            found.setdefault(row["hero_id"], []).append(value)
+    return found, missing
 
 def _players(rows: list[dict]) -> list[PlayerGame]:
     names = [f.name for f in fields(PlayerGame)]
@@ -135,7 +153,22 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
         return [dict(r) for r in rows]
 
     # ---- heroes ----
-
+    @app.get("/api/heroes")
+    def hero_list(conn: Conn):
+        snapshot = _snapshot_or_404(conn, HEROES, {})
+        roles, missing_roles = _memberships(conn, HERO_ROLES, "role", ROLES)
+        lanes, missing_lanes = _memberships(conn, HERO_LANES, "lane", LANES)
+        heroes = [
+            {**h, "roles": roles.get(h["id"], []), "lanes": lanes.get(h["id"], [])}
+            for h in queries.rows(conn, "heroes__heroes", snapshot["id"], order_by="name")
+        ]
+        return {
+            **_meta(snapshot),
+            "heroes": heroes,
+            "missing_roles": missing_roles,
+            "missing_lanes": missing_lanes,
+        }
+    
     @app.get("/api/hero-rank")
     def hero_rank(conn: Conn, days: str = "7", rank: str = "all"):
         params = {
@@ -165,8 +198,8 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
 
     @app.get("/api/heroes/{hero_id}/relations")
     def relations(hero_id: int, conn: Conn):
-        snapshot = _snapshot_or_404(conn, HERO_RELATIONS, {})
-        rows = queries.rows(conn, "hero_relations__relations", snapshot["id"], hero_id=hero_id)
+        snapshot = _snapshot_or_404(conn, HEROES, {})
+        rows = queries.rows(conn, "heroes__relations", snapshot["id"], hero_id=hero_id)
         return {**_meta(snapshot), "relations": rows}
 
     @app.get("/api/heroes/{hero_id}/trends")

@@ -44,11 +44,22 @@ def client(tmp_path):
             {"hero_id": 45, "date": "2026-11-11", "pick": 0.5, "win": 55.0, "ban": 1.0, "rank_code": "101"},
         ],
     })
-    store_snapshot(conn, "hero_relations", "default", {}, NEW, {
+    store_snapshot(conn, "heroes", "default", {}, NEW, {
+        "heroes": [
+            {"id": 88, "name": "Masha", "head": "https://example.test/masha.png", "smallmap": None},
+            {"id": 45, "name": "Argus", "head": None, "smallmap": None},
+        ],
         "relations": [
             {"hero_id": 88, "kind": "assist", "target_id": 93},
             {"hero_id": 45, "kind": "weak", "target_id": 17},
         ],
+    })
+    for role, ids in {"tank": [45], "fighter": [88, 45]}.items():
+        store_snapshot(conn, "hero_roles", role, {"role": role}, NEW, {
+            "members": [{"hero_id": i, "name": "x", "sortid": [1], "roadsort": [2]} for i in ids],
+        })
+    store_snapshot(conn, "hero_lanes", "exp", {"lane": "exp"}, NEW, {
+        "members": [{"hero_id": 88, "name": "Masha", "sortid": [1], "roadsort": [2]}],
     })
     store_snapshot(conn, "esports_standings", "id", {"league": "id"}, NEW, {
         "standings": [
@@ -67,7 +78,7 @@ def client(tmp_path):
 
 
 def test_health(client):
-    assert client.get("/api/health").json() == {"status": "ok", "snapshots": 6}
+    assert client.get("/api/health").json() == {"status": "ok", "snapshots": 9}
 
 
 def test_datasets_lists_each_label_with_its_snapshot_count(client):
@@ -143,3 +154,20 @@ def test_cors_allows_the_vite_dev_server(client):
         headers={"Origin": "http://localhost:5173", "Access-Control-Request-Method": "GET"},
     )
     assert response.headers["access-control-allow-origin"] == "http://localhost:5173"
+
+def test_hero_list_includes_roles_and_lanes(client):
+    body = client.get("/api/heroes").json()
+    by_name = {h["name"]: h for h in body["heroes"]}
+    assert by_name["Masha"]["roles"] == ["fighter"]
+    assert by_name["Argus"]["roles"] == ["tank", "fighter"]
+    assert by_name["Masha"]["lanes"] == ["exp"]
+    assert by_name["Argus"]["lanes"] == []
+    assert body["missing_roles"] == ["assassin", "mage", "marksman", "support"]
+    assert body["missing_lanes"] == ["mid", "roam", "jungle", "gold"]
+
+
+def test_hero_list_without_data_is_a_404_that_names_the_command(tmp_path):
+    empty = TestClient(create_app(tmp_path / "empty.db"))
+    response = empty.get("/api/heroes")
+    assert response.status_code == 404
+    assert "mlbb-stats export heroes" in response.json()["detail"]

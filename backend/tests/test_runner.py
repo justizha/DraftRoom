@@ -4,10 +4,23 @@ import json
 
 import httpx
 
-from mlbb_stats.datasets import ESPORTS_STANDINGS, HERO_RANK, HERO_TRENDS, PLAYOFFS
+from mlbb_stats.datasets import (
+    ESPORTS_STANDINGS,
+    HERO_RANK,
+    HERO_TRENDS,
+    HEROES,
+    PLAYOFFS,
+)
 from mlbb_stats.runner import run_all, run_one
 
-from .factories import make_match, make_page, make_playoffs, make_record, make_trend
+from .factories import (
+    make_hero_entry,
+    make_match,
+    make_page,
+    make_playoffs,
+    make_record,
+    make_trend,
+)
 
 
 def good_handler(request):
@@ -125,3 +138,12 @@ def test_run_one_also_stores_a_snapshot_in_the_database(make_client, data_dirs, 
     assert snapshot["source"].startswith("hero_rank_7_mythic_")
     assert conn.execute("SELECT COUNT(*) FROM hero_rank__heroes").fetchone()[0] == 2
     assert conn.execute("SELECT COUNT(*) FROM hero_rank__synergy").fetchone()[0] == 3
+
+def test_heroes_dataset_stores_heroes_and_relations(make_client, data_dirs, conn):
+    page = make_page([make_hero_entry(88, "Masha", assist=[93], strong=[15], weak=[17])])
+    client, _ = make_client(lambda request: httpx.Response(200, json=page))
+
+    run_one(client, HEROES, {}, conn=conn)
+
+    assert conn.execute("SELECT name FROM heroes__heroes").fetchone()["name"] == "Masha"
+    assert conn.execute("SELECT COUNT(*) FROM heroes__relations").fetchone()[0] == 3

@@ -1,8 +1,21 @@
 import pytest
 
-from mlbb_stats.heroes import parse_links, parse_relations, parse_trends
+from mlbb_stats.heroes import (
+    parse_hero_list,
+    parse_links,
+    parse_positions,
+    parse_relations,
+    parse_trends,
+)
 
-from .factories import make_links, make_page, make_relations, make_trend
+from .factories import (
+    make_hero_entry,
+    make_links,
+    make_page,
+    make_position_entry,
+    make_relations,
+    make_trend,
+)
 
 
 def test_links_are_converted_to_percent():
@@ -78,3 +91,55 @@ def test_real_trends_sample_still_parses(load_sample):
     for p in points:
         assert len(p.date) == 10  # YYYY-MM-DD
         assert 0 <= p.win <= 100
+
+def test_hero_list_gives_names_and_icons():
+    page = make_page([make_hero_entry(88, "Masha"), make_hero_entry(45, "Argus", head=None)])
+    heroes = parse_hero_list([page])
+    assert [(h.id, h.name) for h in heroes] == [(88, "Masha"), (45, "Argus")]
+    assert heroes[0].head == "https://example.test/h.png"
+    assert heroes[1].head is None
+
+
+def test_hero_list_deduplicates_and_falls_back_on_missing_names():
+    entry = make_hero_entry(88, "x")
+    entry["data"]["hero"]["data"]["name"] = None
+    heroes = parse_hero_list([make_page([entry]), make_page([entry])])
+    assert [(h.id, h.name) for h in heroes] == [(88, "Hero 88")]
+
+
+def test_relations_can_be_read_from_the_hero_list_response():
+    page = make_page([make_hero_entry(88, "Masha", assist=[93, 19, 0], strong=[15, 0], weak=[17])])
+    rels = parse_relations([page])
+    assert {(r.kind, r.target_id) for r in rels} == {
+        ("assist", 93), ("assist", 19), ("strong", 15), ("weak", 17),
+    }
+
+
+def test_positions_keep_the_raw_codes():
+    page = make_page([make_position_entry(88, "Masha", sortid=[2, 5], roadsort=[1, 3])])
+    (p,) = parse_positions([page])
+    assert (p.hero_id, p.name) == (88, "Masha")
+    assert p.sortid == (2, 5)
+    assert p.roadsort == (1, 3)
+
+
+def test_positions_handle_missing_fields():
+    entry = make_position_entry(88, "Masha")
+    del entry["data"]["hero"]["data"]["sortid"]
+    (p,) = parse_positions([make_page([entry])])
+    assert p.sortid == ()
+
+
+def test_real_hero_list_sample_still_parses(load_sample):
+    page = load_sample("heroes_sample")
+    heroes = parse_hero_list([page])
+    assert heroes
+    assert len({h.id for h in heroes}) == len(heroes)
+    assert all(h.name for h in heroes)
+    assert {r.kind for r in parse_relations([page])} <= {"assist", "strong", "weak"}
+
+
+def test_real_positions_sample_still_parses(load_sample):
+    positions = parse_positions([load_sample("heroes_positions_sample")])
+    assert positions
+    assert all(p.name and p.hero_id for p in positions)

@@ -1,5 +1,6 @@
-import httpx
 import json
+
+import httpx
 
 BASE = "https://arena.rone.dev"
 

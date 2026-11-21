@@ -1,4 +1,4 @@
-from .models import HeroLink, HeroRelation, HeroTrendPoint
+from .models import Hero, HeroLink, HeroPosition, HeroRelation, HeroTrendPoint
 
 
 def _records(pages: list[dict]):
@@ -7,6 +7,34 @@ def _records(pages: list[dict]):
         data = data if isinstance(data, dict) else {}
         for rec in data.get("records") or []:
             yield rec["data"]
+
+
+def parse_hero_list(pages: list[dict]) -> list[Hero]:
+    heroes: dict[int, Hero] = {}
+    for d in _records(pages):
+        hero_id = d["hero_id"]
+        info = (d.get("hero") or {}).get("data") or {}
+        heroes.setdefault(hero_id, Hero(
+            id=hero_id,
+            name=info.get("name") or f"Hero {hero_id}",
+            head=info.get("head"),
+            smallmap=info.get("smallmap"),
+        ))
+    return list(heroes.values())
+
+
+def parse_positions(pages: list[dict]) -> list[HeroPosition]:
+    found: dict[int, HeroPosition] = {}
+    for d in _records(pages):
+        hero_id = d["hero_id"]
+        info = (d.get("hero") or {}).get("data") or {}
+        found.setdefault(hero_id, HeroPosition(
+            hero_id=hero_id,
+            name=info.get("name"),
+            sortid=tuple(info.get("sortid") or ()),
+            roadsort=tuple(info.get("roadsort") or ()),
+        ))
+    return list(found.values())
 
 
 def parse_links(pages: list[dict], kind: str) -> list[HeroLink]:

@@ -126,3 +126,35 @@ def make_match_detail(match_id, games):
             for n, d, teams in games
         ],
     }
+
+def make_hero_entry(hero_id, name, head="https://example.test/h.png",
+                    smallmap="https://example.test/m.png", assist=(), strong=(), weak=()):
+    return {"data": {
+        "hero": {"data": {"head": head, "name": name, "smallmap": smallmap}},
+        "hero_id": hero_id,
+        "relation": {
+            "assist": {"target_hero_id": list(assist)},
+            "strong": {"target_hero_id": list(strong)},
+            "weak": {"target_hero_id": list(weak)},
+        },
+    }}
+
+
+def make_position_entry(hero_id, name, sortid=(1,), roadsort=(2,)):
+    return {
+        "id": hero_id,
+        "data": {
+            "hero": {"data": {
+                "name": name,
+                "roadsort": list(roadsort),
+                "smallmap": "https://example.test/m.png",
+                "sortid": list(sortid),
+            }},
+            "hero_id": hero_id,
+            "relation": {
+                "assist": {"target_hero_id": []},
+                "strong": {"target_hero_id": []},
+                "weak": {"target_hero_id": []},
+            },
+        },
+    }
