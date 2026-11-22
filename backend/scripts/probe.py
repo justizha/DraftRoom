@@ -78,7 +78,7 @@ def main() -> None:
             except httpx.HTTPStatusError as e:
                 summary[path] = {"status": e.response.status_code, "body": e.response.text[:300]}
                 print(f"{e.response.status_code}  {path}")
-            except Exception as e:  # keep probing
+            except Exception as e:  # noqa: BLE001 - probe must continue for unexpected failures
                 summary[path] = {"error": repr(e)}
                 print(f"ERR  {path}: {e!r}")
             time.sleep(0.5)
