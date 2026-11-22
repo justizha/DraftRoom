@@ -64,3 +64,19 @@ def test_unknown_draft_is_a_404(client):
 )
 def test_invalid_drafts_are_rejected(client, body):
     assert client.post("/api/drafts", json=body).status_code == 422
+
+def test_draft_size_limit_counts_bytes_not_characters(client):
+    fits = {"name": "ok", "data": {"text": "é" * 40_000}}      # about 80 KB as UTF-8
+    too_big = {"name": "ok", "data": {"text": "é" * 60_000}}   # about 120 KB as UTF-8
+    assert client.post("/api/drafts", json=fits).status_code == 201
+    assert client.post("/api/drafts", json=too_big).status_code == 422
+
+
+def test_oversized_request_body_gets_a_413_with_cors_headers(client):
+    response = client.post(
+        "/api/drafts",
+        content=b"x" * 1_000_001,
+        headers={"content-type": "application/json", "Origin": "http://localhost:5173"},
+    )
+    assert response.status_code == 413
+    assert response.headers["access-control-allow-origin"] == "http://localhost:5173"

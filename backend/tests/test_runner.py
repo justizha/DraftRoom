@@ -147,3 +147,19 @@ def test_heroes_dataset_stores_heroes_and_relations(make_client, data_dirs, conn
 
     assert conn.execute("SELECT name FROM heroes__heroes").fetchone()["name"] == "Masha"
     assert conn.execute("SELECT COUNT(*) FROM heroes__relations").fetchone()[0] == 3
+
+def test_truncated_fetch_is_a_failure_and_stores_nothing(make_client, data_dirs, conn):
+    _, out_dir = data_dirs
+
+    def handler(request):
+        page = make_page([make_record(1, "A", 0.01, 0.5, 0.0)], total=1000)
+        return httpx.Response(200, json=page)
+
+    ds = dataclasses.replace(HERO_RANK, grid={"days": ["7"], "rank": ["mythic"]})
+    client, _ = make_client(handler)
+
+    failed = run_all(client, ds, delay=0, conn=conn)
+
+    assert failed == [{"days": "7", "rank": "mythic"}]
+    assert not (out_dir / "hero_rank").exists()
+    assert conn.execute("SELECT COUNT(*) FROM snapshots").fetchone()[0] == 0

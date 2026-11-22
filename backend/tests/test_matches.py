@@ -148,3 +148,15 @@ def test_sync_replaces_database_rows_instead_of_duplicating(make_client, data_di
     players = conn.execute("SELECT COUNT(*) FROM esports_player_games WHERE league = 'id'")
     assert teams.fetchone()[0] == 4
     assert players.fetchone()[0] == 4
+
+def test_match_tables_use_the_declared_types(make_client, data_dirs, conn):
+    client, _ = make_client(league_handler([]))
+    sync_matches(client, "id", delay=0, conn=conn)
+
+    declared = {
+        r["name"]: r["type"] for r in conn.execute("PRAGMA table_info(esports_player_games)")
+    }
+    assert declared["kills"] == "INTEGER"
+    assert declared["kda"] == "REAL"
+    assert declared["won"] == "INTEGER"
+    assert declared["league"] == "TEXT"

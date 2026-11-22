@@ -3,7 +3,15 @@ import sqlite3
 
 import pytest
 
-from mlbb_stats.db import backup_db, replace_rows, store_snapshot, summary, table_counts
+from mlbb_stats.db import (
+    backup_db,
+    replace_rows,
+    schema_from_dataclass,
+    store_snapshot,
+    summary,
+    table_counts,
+)
+from mlbb_stats.models import PlayerGame
 
 
 def snap(conn, parts, source=None, label="7_mythic", dataset="hero_rank"):
@@ -110,3 +118,42 @@ def test_backup_copies_the_database(conn, tmp_path):
         assert copy.execute("SELECT COUNT(*) FROM hero_rank__heroes").fetchone()[0] == 1
     finally:
         copy.close()
+
+def test_a_column_that_starts_out_empty_still_stores_numbers_as_numbers(conn):
+    snap(conn, {"games": [{"id": 1, "score": None}]}, source="a")
+    snap(conn, {"games": [{"id": 2, "score": 3}]}, source="b")
+    kinds = {
+        r["id"]: r["kind"]
+        for r in conn.execute("SELECT id, typeof(score) AS kind FROM hero_rank__games")
+    }
+    assert kinds == {1: "null", 2: "integer"}
+
+
+def test_explicit_column_types_are_used_even_when_the_first_rows_are_empty(conn):
+    types = {"a": "INTEGER", "b": "REAL"}
+    replace_rows(conn, "t", [{"a": None, "b": None}], column_types=types, league="id")
+    replace_rows(conn, "t", [{"a": 3, "b": 2.5}], column_types=types, league="my")
+
+    declared = {r["name"]: r["type"] for r in conn.execute("PRAGMA table_info(t)")}
+    assert (declared["a"], declared["b"], declared["league"]) == ("INTEGER", "REAL", "TEXT")
+    rows = conn.execute(
+        "SELECT league, typeof(a) AS ta, typeof(b) AS tb FROM t ORDER BY league"
+    ).fetchall()
+    assert [(r["league"], r["ta"], r["tb"]) for r in rows] == [
+        ("id", "null", "null"),
+        ("my", "integer", "real"),
+    ]
+
+
+def test_explicit_types_create_an_empty_table_when_there_are_no_rows(conn):
+    replace_rows(conn, "t", [], column_types={"a": "INTEGER"}, league="id")
+    assert table_counts(conn)["t"] == 0
+
+
+def test_schema_from_dataclass_maps_annotations_to_sql_types():
+    schema = schema_from_dataclass(PlayerGame)
+    assert schema["kills"] == "INTEGER"
+    assert schema["kda"] == "REAL"
+    assert schema["won"] == "INTEGER"
+    assert schema["item_ids"] == "TEXT"
+    assert schema["hero"] == "TEXT"

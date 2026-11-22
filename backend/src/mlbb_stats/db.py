@@ -2,7 +2,9 @@ import json
 import re
 import sqlite3
 from collections.abc import Sequence
+from dataclasses import fields
 from pathlib import Path
+from typing import get_args, get_origin, get_type_hints
 
 from .config import DB_PATH
 
@@ -80,6 +82,18 @@ def _adapt(value):
     return value
 
 
+def _declared_type(kinds: set[type]) -> str:
+    if not kinds:
+        # Only None seen so far. Declaring TEXT here would make SQLite turn later
+        # numbers into text, so declare nothing and let values keep their type.
+        return ""
+    if kinds <= {bool, int}:
+        return "INTEGER"
+    if kinds <= {bool, int, float}:
+        return "REAL"
+    return "TEXT"
+
+
 def _column_types(rows: list[dict]) -> dict[str, str]:
     kinds_by_column: dict[str, set[type]] = {}
     for row in rows:
@@ -92,13 +106,26 @@ def _column_types(rows: list[dict]) -> dict[str, str]:
         _ident(key)  # validates the name
         if key == "snapshot_id":
             raise ValueError("'snapshot_id' is a reserved column name")
-        if kinds and kinds <= {bool, int}:
-            columns[key] = "INTEGER"
-        elif kinds and kinds <= {bool, int, float}:
-            columns[key] = "REAL"
-        else:
-            columns[key] = "TEXT"
+        columns[key] = _declared_type(kinds)
     return columns
+
+
+def _sql_type(annotation) -> str:
+    if get_origin(annotation) in (tuple, list, dict):
+        return "TEXT"  # stored as JSON
+    args = [a for a in get_args(annotation) if a is not type(None)]
+    base = args[0] if args else annotation
+    if base in (bool, int):
+        return "INTEGER"
+    if base is float:
+        return "REAL"
+    return "TEXT"
+
+
+def schema_from_dataclass(cls) -> dict[str, str]:
+    """Explicit column types for a dataclass, so they don't depend on the rows seen first."""
+    hints = get_type_hints(cls)
+    return {f.name: _sql_type(hints[f.name]) for f in fields(cls)}
 
 
 def table_exists(conn: sqlite3.Connection, table: str) -> bool:
@@ -112,7 +139,7 @@ def _ensure_table(
     conn: sqlite3.Connection, table: str, columns: dict[str, str], snapshot: bool
 ) -> None:
     name = _ident(table)
-    body = ", ".join(f"{_ident(c)} {t}" for c, t in columns.items())
+    body = ", ".join(f"{_ident(c)} {t}".rstrip() for c, t in columns.items())
     if snapshot:
         body = (
             "snapshot_id INTEGER NOT NULL REFERENCES snapshots(id) ON DELETE CASCADE, "
@@ -122,7 +149,9 @@ def _ensure_table(
     existing = {row[1] for row in conn.execute(f"PRAGMA table_info({name})")}
     for column, sql_type in columns.items():
         if column not in existing:
-            conn.execute(f"ALTER TABLE {name} ADD COLUMN {_ident(column)} {sql_type}")
+            conn.execute(
+                f"ALTER TABLE {name} ADD COLUMN {_ident(column)} {sql_type}".rstrip()
+            )
     if snapshot:
         conn.execute(
             f"CREATE INDEX IF NOT EXISTS {_ident(table + '__snapshot')} "
@@ -131,9 +160,13 @@ def _ensure_table(
 
 
 def _write_rows(
-    conn: sqlite3.Connection, table: str, rows: list[dict], snapshot_id: int | None = None
+    conn: sqlite3.Connection,
+    table: str,
+    rows: list[dict],
+    snapshot_id: int | None = None,
+    column_types: dict[str, str] | None = None,
 ) -> None:
-    columns = _column_types(rows)
+    columns = {**_column_types(rows), **(column_types or {})}
     _ensure_table(conn, table, columns, snapshot=snapshot_id is not None)
     names = list(columns)
     column_sql = ", ".join(_ident(n) for n in names)
@@ -183,14 +216,27 @@ def store_snapshot(
     return snapshot_id
 
 
-def replace_rows(conn: sqlite3.Connection, table: str, rows: list[dict], **scope) -> None:
-    """Replace every row of `table` that matches `scope` (e.g. league="id") with `rows`."""
+def replace_rows(
+    conn: sqlite3.Connection,
+    table: str,
+    rows: list[dict],
+    *,
+    column_types: dict[str, str] | None = None,
+    **scope,
+) -> None:
+    """Replace every row of `table` that matches `scope` (e.g. league="id") with `rows`.
+    `column_types` pins explicit SQL types instead of inferring them from the rows."""
     if not scope:
         raise ValueError("replace_rows needs a scope, e.g. league='id'")
     full = [{**row, **scope} for row in rows]
+    columns = _column_types(full) if full else {}
+    for column, value in scope.items():
+        columns.setdefault(column, _declared_type({type(value)}))
+    if column_types:
+        columns = {**columns, **column_types}
     with conn:
-        if full:
-            _ensure_table(conn, table, _column_types(full), snapshot=False)
+        if full or column_types:
+            _ensure_table(conn, table, columns, snapshot=False)
         elif not table_exists(conn, table):
             return
         where = " AND ".join(f"{_ident(k)} = ?" for k in scope)
@@ -199,7 +245,7 @@ def replace_rows(conn: sqlite3.Connection, table: str, rows: list[dict], **scope
             [_adapt(v) for v in scope.values()],
         )
         if full:
-            _write_rows(conn, table, full)
+            _write_rows(conn, table, full, column_types=column_types)
 
 
 def summary(conn: sqlite3.Connection) -> list[sqlite3.Row]:

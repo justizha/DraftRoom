@@ -5,8 +5,9 @@ from dataclasses import fields
 from pathlib import Path
 from typing import Annotated
 
-from fastapi import Depends, FastAPI, HTTPException, Response
+from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
 
 from . import drafts, queries
@@ -40,7 +41,7 @@ CORS_ORIGINS = [
 ]
 
 MAX_DRAFT_BYTES = 100_000
-
+MAX_BODY_BYTES = 1_000_000
 
 class DraftIn(BaseModel):
     name: str = Field(min_length=1, max_length=120)
@@ -57,7 +58,8 @@ class DraftIn(BaseModel):
     @field_validator("data")
     @classmethod
     def _data_not_huge(cls, value: dict) -> dict:
-        if len(json.dumps(value)) > MAX_DRAFT_BYTES:
+        size = len(json.dumps(value, ensure_ascii=False).encode("utf-8"))
+        if size > MAX_DRAFT_BYTES:
             raise ValueError("draft data is too large (limit 100 KB)")
         return value
 
@@ -123,6 +125,14 @@ def _players(rows: list[dict]) -> list[PlayerGame]:
 
 def create_app(db_path: Path | str | None = None) -> FastAPI:
     app = FastAPI(title="DraftRoom API")
+
+    @app.middleware("http")
+    async def limit_body_size(request: Request, call_next):
+        length = request.headers.get("content-length", "")
+        if length.isdigit() and int(length) > MAX_BODY_BYTES:
+            return JSONResponse({"detail": "request body too large"}, status_code=413)
+        return await call_next(request)
+
     app.add_middleware(
         CORSMiddleware,
         allow_origins=CORS_ORIGINS,

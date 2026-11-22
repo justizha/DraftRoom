@@ -5,8 +5,9 @@ from dataclasses import asdict
 import httpx
 
 from .client import ArenaClient
-from .db import replace_rows
+from .db import replace_rows, schema_from_dataclass
 from .esports import parse_match_details, parse_playoffs, parse_schedule
+from .models import PlayerGame, TeamGame
 from .pro_stats import hero_stats, player_hero_stats, team_hero_stats
 from .storage import (
     cached_match_ids,
@@ -70,8 +71,20 @@ def sync_matches(
         "player_heroes": player_hero_stats(player_games),
     })
     if conn is not None:
-        replace_rows(conn, "esports_team_games", [asdict(t) for t in team_games], league=league)
-        replace_rows(conn, "esports_player_games", [asdict(p) for p in player_games], league=league)
+        replace_rows(
+            conn,
+            "esports_team_games",
+            [asdict(t) for t in team_games],
+            column_types=schema_from_dataclass(TeamGame),
+            league=league,
+        )
+        replace_rows(
+            conn,
+            "esports_player_games",
+            [asdict(p) for p in player_games],
+            column_types=schema_from_dataclass(PlayerGame),
+            league=league,
+        )
     print(
         f"ok    esports_matches {league}: {len(todo) - len(skipped)} new, "
         f"{len(skipped)} skipped, {len(player_games)} player rows total"
