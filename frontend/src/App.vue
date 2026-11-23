@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
+import { useLoad } from './composables/useLoad'
+import { getHealth } from './data/api'
 
 const links = [
   { to: '/', label: 'Meta' },
@@ -7,33 +9,39 @@ const links = [
   { to: '/synergy', label: 'Synergy' },
   { to: '/pro', label: 'Pro' },
 ]
+
+const { error: backendError } = useLoad((signal) => getHealth(signal))
 </script>
 
 <template>
-  <div class="shell">
-    <header>
-      <strong class="brand">DraftRoom</strong>
-      <nav>
-        <RouterLink v-for="l in links" :key="l.to" :to="l.to">{{ l.label }}</RouterLink>
+  <div class="mx-auto max-w-6xl px-6">
+    <header class="flex items-center gap-8 border-b border-neutral-800 py-4">
+      <strong class="text-lg">DraftRoom</strong>
+      <nav class="flex gap-5 text-sm">
+        <RouterLink
+          v-for="l in links"
+          :key="l.to"
+          :to="l.to"
+          class="text-neutral-400 hover:text-neutral-100 aria-[current=page]:font-semibold aria-[current=page]:text-neutral-100"
+        >
+          {{ l.label }}
+        </RouterLink>
       </nav>
     </header>
-    <main>
+
+    <p
+      v-if="backendError"
+      class="mt-4 rounded border border-red-900 bg-red-950/50 px-3 py-2 text-sm text-red-200"
+    >
+      {{ backendError }}
+    </p>
+
+    <main class="py-6">
       <RouterView />
     </main>
-    <footer class="muted">
+
+    <footer class="py-6 text-xs text-neutral-500">
       Data: Rone Arena API. Game data &copy; Moonton. Unofficial, internal tool.
     </footer>
   </div>
 </template>
-
-<style scoped>
-.shell { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-header { display: flex; align-items: center; gap: 32px; padding: 16px 0; border-bottom: 1px solid #8884; }
-.brand { font-size: 1.2rem; }
-nav { display: flex; gap: 20px; }
-nav a { text-decoration: none; opacity: 0.65; }
-nav a.router-link-exact-active { opacity: 1; font-weight: 600; }
-main { padding: 24px 0; }
-footer { padding: 24px 0; font-size: 0.8rem; }
-.muted { opacity: 0.6; }
-</style>
