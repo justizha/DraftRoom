@@ -9,10 +9,15 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   backend:
     name: Backend (Python 3.13)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: backend
@@ -21,20 +26,22 @@ jobs:
       - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.13"
-          activate-environment: true
-      - run: uv sync --locked --dev
+      - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run pytest
 
   frontend:
     name: Frontend (Vue + Bun)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.6
       - run: bun install --frozen-lockfile
       - run: bun run test
       - run: bun run build
