@@ -1,6 +1,7 @@
 import pytest
 
 from mlbb_stats.heroes import (
+    parse_catalog,
     parse_hero_list,
     parse_links,
     parse_positions,
@@ -143,3 +144,39 @@ def test_real_positions_sample_still_parses(load_sample):
     positions = parse_positions([load_sample("heroes_positions_sample")])
     assert positions
     assert all(p.name and p.hero_id for p in positions)
+
+
+def _catalog_entry(hero_id, **images):
+    return {"data": {"hero_id": hero_id, "hero": {"data": {"name": "Some Title"}}, **images}}
+
+
+def test_catalog_gives_three_images_per_hero():
+    page = make_page([
+        _catalog_entry(88, head="h.jpg", head_big="hb.jpg", painting="p.webp"),
+        _catalog_entry(45, head="h2.jpg"),
+    ])
+    art = parse_catalog([page])
+    assert [(a.hero_id, a.head, a.head_big, a.painting) for a in art] == [
+        (88, "h.jpg", "hb.jpg", "p.webp"),
+        (45, "h2.jpg", None, None),
+    ]
+
+
+def test_catalog_deduplicates_across_pages():
+    page = make_page([_catalog_entry(88, head="first.jpg")])
+    later = make_page([_catalog_entry(88, head="second.jpg")])
+    (art,) = parse_catalog([page, later])
+    assert art.head == "first.jpg"
+    assert parse_catalog([make_page([])]) == []
+
+
+def test_real_catalog_sample_still_parses(load_sample):
+    art = parse_catalog([load_sample("hero_catalog_sample")])
+    assert art
+    assert len({a.hero_id for a in art}) == len(art)
+    for a in art:
+        assert a.hero_id > 0
+        assert a.head and a.head.startswith("https://")
+        assert a.head_big and a.head_big.startswith("https://")
+        # painting is missing for most heroes in the real data, so it's optional
+        assert a.painting is None or a.painting.startswith("https://")
