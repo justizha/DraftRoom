@@ -3,6 +3,7 @@ from dataclasses import asdict, dataclass
 
 from .esports import parse_playoffs, parse_schedule, parse_standings
 from .heroes import (
+    parse_catalog,
     parse_hero_list,
     parse_links,
     parse_positions,
@@ -53,6 +54,15 @@ HEROES = Dataset(
         "heroes": [asdict(h) for h in parse_hero_list(pages)],
         "relations": [asdict(r) for r in parse_relations(pages)],
     },
+)
+
+# Portrait, big portrait and splash art for every hero.
+HERO_CATALOG = Dataset(
+    name="hero_catalog",
+    path="/api/academy/heroes/catalog",
+    grid={},
+    defaults={},
+    build=lambda pages: {"art": [asdict(a) for a in parse_catalog(pages)]},
 )
 
 # A hero's roles and lanes are the filters it appears under; the snapshot label
@@ -149,6 +159,7 @@ DATASETS = {
     for d in [
         HERO_RANK,
         HEROES,
+        HERO_CATALOG,
         HERO_ROLES,
         HERO_LANES,
         PLAYOFFS,

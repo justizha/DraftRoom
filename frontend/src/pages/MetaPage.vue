@@ -18,7 +18,21 @@ const minPick = ref(0.2)
 const sortKey = ref<keyof Hero>('win')
 const sortDesc = ref(true)
 
-onMounted(() => filters.load())
+// Hero portraits from the hero_catalog export, keyed by hero id.
+// Missing file or hero = no image; the table still works.
+const portraits = ref<Record<number, string>>({})
+
+onMounted(async () => {
+  filters.load()
+  try {
+    const res = await fetch('/data/hero_catalog/default.json')
+    if (!res.ok) return
+    const json: { art: { hero_id: number; head: string | null }[] } = await res.json()
+    portraits.value = Object.fromEntries(
+      json.art.filter(a => a.head).map(a => [a.hero_id, a.head as string]),
+    )
+  } catch { /* no catalog exported yet */ }
+})
 
 watch(
   () => filters.currentFile,
@@ -51,7 +65,8 @@ function sortBy(k: keyof Hero) {
 
 const option = computed(() => ({
   tooltip: {
-    formatter: (p: { data: [number, number, number, string] }) =>
+    formatter: (p: { data: [number, number, number, string, string?] }) =>
+      (p.data[4] ? `<img src="${p.data[4]}" width="40" height="40" style="border-radius:6px;display:block;margin-bottom:4px" />` : '') +
       `${p.data[3]}<br/>Pick ${p.data[0]}%<br/>Win ${p.data[1]}%<br/>Ban ${p.data[2]}%`,
   },
   grid: { left: 60, right: 30, top: 30, bottom: 60 },
@@ -59,7 +74,7 @@ const option = computed(() => ({
   yAxis: { type: 'value', name: 'Win rate (%)', nameLocation: 'middle', nameGap: 45, scale: true },
   series: [{
     type: 'scatter',
-    data: filtered.value.map(h => [h.pick, h.win, h.ban, h.name]),
+    data: filtered.value.map(h => [h.pick, h.win, h.ban, h.name, portraits.value[h.id]]),
     symbolSize: (d: [number, number, number, string]) => 6 + Math.sqrt(d[2]) * 3,
     markLine: { silent: true, symbol: 'none', data: [{ yAxis: 50 }] },
   }],
@@ -104,7 +119,13 @@ const option = computed(() => ({
       </thead>
       <tbody>
         <tr v-for="h in sorted" :key="h.id">
-          <td>{{ h.name }}</td>
+          <td>
+            <span class="hero">
+              <img v-if="portraits[h.id]" :src="portraits[h.id]" :alt="h.name" class="portrait" loading="lazy" />
+              <span v-else class="portrait" />
+              {{ h.name }}
+            </span>
+          </td>
           <td>{{ h.win.toFixed(2) }}</td>
           <td>{{ h.pick.toFixed(2) }}</td>
           <td>{{ h.ban.toFixed(2) }}</td>
@@ -123,4 +144,6 @@ table { width: 100%; border-collapse: collapse; }
 th, td { padding: 6px 10px; text-align: right; border-bottom: 1px solid #8884; }
 th:first-child, td:first-child { text-align: left; }
 th { cursor: pointer; user-select: none; }
+.hero { display: inline-flex; align-items: center; gap: 10px; }
+.portrait { width: 32px; height: 32px; border-radius: 6px; object-fit: cover; background: #8882; flex: none; }
 </style>
