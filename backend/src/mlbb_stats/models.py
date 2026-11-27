@@ -120,6 +120,14 @@ class Hero:
 
 
 @dataclass(frozen=True, slots=True)
+class HeroArt:
+    hero_id: int
+    head: str | None      # square portrait
+    head_big: str | None  # larger portrait
+    painting: str | None  # full splash art; the API has it for only a few heroes
+
+
+@dataclass(frozen=True, slots=True)
 class HeroPosition:
     hero_id: int
     name: str | None

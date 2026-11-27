@@ -1,4 +1,4 @@
-from .models import Hero, HeroLink, HeroPosition, HeroRelation, HeroTrendPoint
+from .models import Hero, HeroArt, HeroLink, HeroPosition, HeroRelation, HeroTrendPoint
 
 
 def _records(pages: list[dict]):
@@ -21,6 +21,21 @@ def parse_hero_list(pages: list[dict]) -> list[Hero]:
             smallmap=info.get("smallmap"),
         ))
     return list(heroes.values())
+
+
+def parse_catalog(pages: list[dict]) -> list[HeroArt]:
+    """Hero images from the academy catalog. Its hero.data.name is a title
+    ("Esper Assassin"), not the hero's name, so names come from the hero list."""
+    art: dict[int, HeroArt] = {}
+    for d in _records(pages):
+        hero_id = d["hero_id"]
+        art.setdefault(hero_id, HeroArt(
+            hero_id=hero_id,
+            head=d.get("head"),
+            head_big=d.get("head_big"),
+            painting=d.get("painting"),
+        ))
+    return list(art.values())
 
 
 def parse_positions(pages: list[dict]) -> list[HeroPosition]:
