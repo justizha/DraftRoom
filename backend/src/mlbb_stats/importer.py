@@ -2,7 +2,7 @@ import gzip
 import json
 import re
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from . import storage
@@ -21,7 +21,7 @@ def parse_raw_name(filename: str) -> tuple[str, str] | None:
     stem = match["stem"]
     for name in sorted(DATASETS, key=len, reverse=True):
         if stem.startswith(name + "_"):
-            when = datetime.strptime(match["ts"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+            when = datetime.strptime(match["ts"], "%Y%m%dT%H%M%SZ").replace(tzinfo=UTC)
             return name, when.isoformat()
     return None
 

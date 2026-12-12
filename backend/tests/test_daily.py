@@ -28,10 +28,8 @@ def one_dataset(monkeypatch):
 
 def test_lock_blocks_a_second_run(tmp_path):
     path = tmp_path / "daily.lock"
-    with lock(path):
-        with pytest.raises(AlreadyRunning):
-            with lock(path):
-                pass
+    with lock(path), pytest.raises(AlreadyRunning), lock(path):
+        pass
     assert not path.exists()
 
 

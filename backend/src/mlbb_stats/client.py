@@ -1,6 +1,7 @@
 import math
 import time
 from collections.abc import Callable
+from typing import Self
 
 import httpx
 
@@ -99,7 +100,7 @@ class ArenaClient:
     def close(self) -> None:
         self._http.close()
 
-    def __enter__(self) -> "ArenaClient":
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(self, *exc) -> None:

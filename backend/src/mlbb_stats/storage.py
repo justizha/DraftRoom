@@ -2,14 +2,14 @@ import gzip
 import json
 import shutil
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .config import FRONTEND_DATA_DIR, RAW_DIR
 
 
 def utc_now() -> datetime:
-    return datetime.now(timezone.utc)
+    return datetime.now(UTC)
 
 
 def save_raw(name: str, body: dict) -> Path:
