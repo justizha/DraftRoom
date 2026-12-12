@@ -3,6 +3,7 @@ from dataclasses import asdict
 import pytest
 from fastapi.testclient import TestClient
 
+from mlbb_stats import db
 from mlbb_stats.api import create_app
 from mlbb_stats.db import connect, replace_rows, store_snapshot
 from mlbb_stats.esports import parse_match_details
@@ -171,3 +172,19 @@ def test_hero_list_without_data_is_a_404_that_names_the_command(tmp_path):
     response = empty.get("/api/heroes")
     assert response.status_code == 404
     assert "mlbb-stats export heroes" in response.json()["detail"]
+
+def test_schema_is_set_up_once_at_startup_not_per_request(tmp_path, monkeypatch):
+    calls = []
+    real = db._init_schema
+
+    def counting(conn):
+        calls.append(1)
+        real(conn)
+
+    monkeypatch.setattr(db, "_init_schema", counting)
+    client = TestClient(create_app(tmp_path / "once.db"))
+    assert len(calls) == 1
+
+    for _ in range(3):
+        assert client.get("/api/health").status_code == 200
+    assert len(calls) == 1

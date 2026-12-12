@@ -7,6 +7,7 @@ import httpx
 from .client import ArenaClient
 from .datasets import HERO_RANK, Dataset
 from .db import store_snapshot
+from .queries import stored_hero_ids
 from .rank import parse_rank
 from .storage import (
     clear_partial,
@@ -23,14 +24,21 @@ def label_for(ds: Dataset, params: dict[str, str]) -> str:
     return "_".join(params[k] for k in ds.grid) or "default"
 
 
-def hero_ids(client: ArenaClient) -> list[int]:
-    """The roster. Any filter returns every hero, so the choice here doesn't matter."""
+def hero_ids(client: ArenaClient, conn: sqlite3.Connection | None = None) -> list[int]:
+    """The roster: the stored hero list when it's recent, otherwise the rank endpoint."""
+    if conn is not None:
+        stored = stored_hero_ids(conn)
+        if stored:
+            return stored
     pages = client.paginate(HERO_RANK.path, days="30", rank="all")
     return sorted(h.id for h in parse_rank(pages))
 
 
 def fetch_pages(
-    client: ArenaClient, ds: Dataset, params: dict[str, str]
+    client: ArenaClient,
+    ds: Dataset,
+    params: dict[str, str],
+    conn: sqlite3.Connection | None = None,
 ) -> tuple[list[dict], list[int]]:
     """Returns (pages, skipped hero ids). Params that appear in the path fill it in;
     the rest go in the query string."""
@@ -44,7 +52,7 @@ def fetch_pages(
     done = load_partial(ds.name, label)
     if done:
         print(f"  resuming {ds.name} {params}: {len(done)} heroes already fetched")
-    ids = hero_ids(client)
+    ids = hero_ids(client, conn)
     pages_by_id: dict[int, dict] = {}
     skipped: list[int] = []
     for i, hero_id in enumerate(ids, 1):
@@ -72,7 +80,7 @@ def run_one(
     conn: sqlite3.Connection | None = None,
 ) -> None:
     label = label_for(ds, params)
-    pages, skipped = fetch_pages(client, ds, params)
+    pages, skipped = fetch_pages(client, ds, params, conn=conn)
     raw_path = save_raw(
         f"{ds.name}_{label}", {"params": params, "skipped": skipped, "pages": pages}
     )

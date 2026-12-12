@@ -1,7 +1,9 @@
 import sqlite3
+from datetime import UTC, datetime, timedelta
 
 from .db import quote_ident, table_exists
 
+ROSTER_MAX_AGE = timedelta(days=7)
 
 def latest_snapshot(conn: sqlite3.Connection, dataset: str, label: str) -> sqlite3.Row | None:
     return conn.execute(
@@ -41,3 +43,22 @@ def rows(
         item.pop("snapshot_id", None)
         out.append(item)
     return out
+
+def stored_hero_ids(
+    conn: sqlite3.Connection,
+    max_age: timedelta = ROSTER_MAX_AGE,
+    now: datetime | None = None,
+) -> list[int]:
+    """Hero ids from the latest stored hero list, or [] when there's no recent one."""
+    snapshot = latest_snapshot(conn, "heroes", "default")
+    if snapshot is None:
+        return []
+    try:
+        fetched = datetime.fromisoformat(snapshot["fetched_at"])
+    except ValueError:
+        return []
+    if fetched.tzinfo is None:
+        fetched = fetched.replace(tzinfo=UTC)
+    if (now or datetime.now(UTC)) - fetched > max_age:
+        return []
+    return sorted(r["id"] for r in rows(conn, "heroes__heroes", snapshot["id"]))

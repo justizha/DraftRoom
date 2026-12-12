@@ -124,6 +124,7 @@ def _players(rows: list[dict]) -> list[PlayerGame]:
 
 
 def create_app(db_path: Path | str | None = None) -> FastAPI:
+    connect(db_path, shared=True).close()  # set up the tables once, here
     app = FastAPI(title="DraftRoom API")
 
     @app.middleware("http")
@@ -141,7 +142,7 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
     )
 
     def get_conn() -> Iterator[sqlite3.Connection]:
-        conn = connect(db_path, shared=True)
+        conn = connect(db_path, shared=True, init=False)
         try:
             yield conn
         finally:

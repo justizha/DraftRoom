@@ -2,13 +2,15 @@ import dataclasses
 import json
 import os
 import time
+from datetime import timedelta
 
 import httpx
 import pytest
 
 from mlbb_stats.datasets import HERO_TRENDS
+from mlbb_stats.db import store_snapshot
 from mlbb_stats.runner import run_one
-from mlbb_stats.storage import clear_partial, load_partial, save_partial
+from mlbb_stats.storage import clear_partial, load_partial, save_partial, utc_now
 
 from .factories import make_page, make_record, make_trend
 
@@ -121,3 +123,50 @@ def test_skipped_heroes_are_retried_on_the_next_run(make_client, data_dirs):
     assert second["skipped"] == []
     assert len(second["trends"]) == 2
     assert not (raw / "_partial" / "hero_trends" / "all_30").exists()
+
+def store_roster(conn, ids, fetched_at):
+    heroes = [{"id": i, "name": f"H{i}", "head": None, "smallmap": None} for i in ids]
+    store_snapshot(
+        conn, "heroes", "default", {}, fetched_at.isoformat(), {"heroes": heroes}, source="roster"
+    )
+
+
+def roster_handler(paths):
+    def handler(request):
+        path = request.url.path
+        paths.append(path)
+        if path == "/api/heroes/rank":
+            return httpx.Response(200, json=roster_page())
+        return httpx.Response(200, json=trend_for(path))
+
+    return handler
+
+
+def test_stored_roster_means_the_rank_endpoint_is_not_called(make_client, data_dirs, conn):
+    paths = []
+    store_roster(conn, [88, 45], utc_now())
+    client, _ = make_client(roster_handler(paths))
+
+    run_one(client, dataclasses.replace(HERO_TRENDS, delay=0), PARAMS, conn=conn)
+
+    assert "/api/heroes/rank" not in paths
+    assert sorted(paths) == ["/api/heroes/45/trends", "/api/heroes/88/trends"]
+
+
+def test_an_old_stored_roster_falls_back_to_the_rank_endpoint(make_client, data_dirs, conn):
+    paths = []
+    store_roster(conn, [88], utc_now() - timedelta(days=8))
+    client, _ = make_client(roster_handler(paths))
+
+    run_one(client, dataclasses.replace(HERO_TRENDS, delay=0), PARAMS, conn=conn)
+
+    assert "/api/heroes/rank" in paths
+
+
+def test_no_stored_roster_falls_back_to_the_rank_endpoint(make_client, data_dirs, conn):
+    paths = []
+    client, _ = make_client(roster_handler(paths))
+
+    run_one(client, dataclasses.replace(HERO_TRENDS, delay=0), PARAMS, conn=conn)
+
+    assert "/api/heroes/rank" in paths

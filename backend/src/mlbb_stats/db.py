@@ -23,9 +23,12 @@ def quote_ident(name: str) -> str:
     return _ident(name)
 
 
-def connect(path: Path | str | None = None, *, shared: bool = False) -> sqlite3.Connection:
+def connect(
+    path: Path | str | None = None, *, shared: bool = False, init: bool = True
+) -> sqlite3.Connection:
     """shared=True lets a connection be used from another thread (the API needs this;
-    each request still gets its own connection)."""
+    each request still gets its own connection). init=False skips the schema setup,
+    for callers that already did it once."""
     target = path if path is not None else DB_PATH
     if isinstance(target, Path):
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -35,7 +38,8 @@ def connect(path: Path | str | None = None, *, shared: bool = False) -> sqlite3.
     conn.execute("PRAGMA busy_timeout = 5000")
     if isinstance(target, Path):
         conn.execute("PRAGMA journal_mode = WAL")
-    _init_schema(conn)
+    if init:
+        _init_schema(conn)
     return conn
 
 
