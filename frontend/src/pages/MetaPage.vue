@@ -2,6 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import VChart from 'vue-echarts'
 import { use } from 'echarts/core'
+import type { ECElementEvent } from 'echarts/core'
 import { ScatterChart } from 'echarts/charts'
 import {
   GridComponent,
@@ -166,12 +167,14 @@ async function select(id: number, scroll = true) {
   }
 }
 
-interface ChartEvent { componentType?: string; data?: Point }
-function onChartOver(p: ChartEvent) {
-  if (p.componentType === 'series' && p.data) hoveredId.value = p.data[5]
+function isPointData(data: ECElementEvent['data']): data is Point {
+  return Array.isArray(data) && typeof data[5] === 'number'
 }
-function onChartClick(p: ChartEvent) {
-  if (p.componentType === 'series' && p.data) select(p.data[5])
+function onChartOver(p: ECElementEvent) {
+  if (p.componentType === 'series' && isPointData(p.data)) hoveredId.value = p.data[5]
+}
+function onChartClick(p: ECElementEvent) {
+  if (p.componentType === 'series' && isPointData(p.data)) select(p.data[5])
 }
 
 /* ---------- chart option ---------- */
